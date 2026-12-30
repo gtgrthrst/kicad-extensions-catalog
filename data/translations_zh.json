@@ -1,0 +1,862 @@
+{
+  "categories": [
+    {
+      "key": "fab_export",
+      "type": "plugin",
+      "title_zh_full": "1.1 PCB 打板製造、報價下單與生產檔匯出",
+      "title_zh_short": "PCB 打板製造、報價下單與生產檔匯出",
+      "title_en": "PCB Fabrication, Quoting & Production Export",
+      "intro_zh": "涵蓋嘉立創（JLCPCB）、PCBWay、AISLER、華秋／NextPCB、Eurocircuits 等板廠一鍵匯出下單工具，以及自動拼板（KiKit）、多廠 Gerber 打包與 3D 列印鋼網工具。"
+    },
+    {
+      "key": "cnc_diy",
+      "type": "plugin",
+      "title_zh_full": "1.2 CNC 雕刻、雷射製板與 DIY 打樣",
+      "title_zh_short": "CNC 雕刻、雷射製板與 DIY 打樣",
+      "title_en": "CNC Milling, Laser Engraving & DIY Prototyping",
+      "intro_zh": "直接由 KiCad 輸出 G-code 或控制雷射／CNC 雕刻機在實驗室與居家環境快速自製單雙面電路板。"
+    },
+    {
+      "key": "bom_sourcing",
+      "type": "plugin",
+      "title_zh_full": "1.3 BOM 物料清單、座標檔、零件採購與組裝輔助",
+      "title_zh_short": "BOM 物料清單、座標檔、零件採購與組裝輔助",
+      "title_en": "BOM, Pick-and-Place, Sourcing & Assembly",
+      "intro_zh": "針對打樣手工焊接、SMT 貼片座標、多組裝變體（Variants）與元器件供應鏈搜尋管理。"
+    },
+    {
+      "key": "dfm_drc",
+      "type": "plugin",
+      "title_zh_full": "1.4 DFM 可製造性分析、DRC 規則與投板前檢查",
+      "title_zh_short": "DFM 可製造性分析、DRC 規則與投板前檢查",
+      "title_en": "DFM Analysis, DRC Rules & Pre-flight Checks",
+      "intro_zh": "在送廠打板前自動攔截製程風險、原理圖／PCB 不一致、常見電路防呆錯誤與高壓／複雜網路間距規則。"
+    },
+    {
+      "key": "autoroute",
+      "type": "plugin",
+      "title_zh_full": "1.5 自動佈線（Autorouter）、扇出（Fanout）與走線編修",
+      "title_zh_short": "自動佈線（Autorouter）、扇出（Fanout）與走線編修",
+      "title_en": "Autorouters, Escape Fanout & Track Editing",
+      "intro_zh": "從經典 Freerouting 到新一代 Rust / CUDA / Vulkan GPU 加速自動佈線器、高密度 IC 扇出及走線圓弧／淚滴美化。"
+    },
+    {
+      "key": "via_copper",
+      "type": "plugin",
+      "title_zh_full": "1.6 過孔縫合（Via Stitching）、屏蔽柵欄與銅箔電源層處理",
+      "title_zh_short": "過孔縫合（Via Stitching）、屏蔽柵欄與銅箔電源層處理",
+      "title_en": "Via Stitching, Shielding Fences & Power Planes",
+      "intro_zh": "強化接地平面低阻抗連接、EMI 射頻過孔護欄、內層多電源自動分割與製程平衡銅填充。"
+    },
+    {
+      "key": "placement",
+      "type": "plugin",
+      "title_zh_full": "1.7 元件擺放、階層式模組複用與陣列佈局",
+      "title_zh_short": "元件擺放、階層式模組複用與陣列佈局",
+      "title_en": "Component Placement, Layout Reuse & Arrays",
+      "intro_zh": "解決多通道重複電路佈局同步、跨專案佈局片段重用、幾何陣列排佈與試算表精準座標控制。"
+    },
+    {
+      "key": "generators",
+      "type": "plugin",
+      "title_zh_full": "1.8 機械鍵盤、LED 陣列、線圈馬達與特殊硬體生成",
+      "title_zh_short": "機械鍵盤、LED 陣列、線圈馬達與特殊硬體生成",
+      "title_en": "Keyboards, LED Matrices, Coils, Motors & Meshes",
+      "intro_zh": "客製化機械鍵盤自動排鍵走線、圖像式 LED 燈陣、平面電感線圈、PCB 馬達與防拆安全網格。"
+    },
+    {
+      "key": "sim_sipi_rf",
+      "type": "plugin",
+      "title_zh_full": "1.9 電路模擬、訊號／電源完整性（SI/PI）、阻抗與射頻天線",
+      "title_zh_short": "電路模擬、訊號／電源完整性（SI/PI）、阻抗與射頻天線",
+      "title_en": "SPICE, EM/RF Simulation, Impedance & SI/PI",
+      "intro_zh": "整合 Xyce SPICE、openEMS 全波電磁與天線模擬、2D 阻抗場求解器、TDR 反射分析、3D 電源完整性與熱分佈模擬。"
+    },
+    {
+      "key": "silk_docs",
+      "type": "plugin",
+      "title_zh_full": "1.10 絲印文字編修、標籤藝術、腳位圖與工程文件匯出",
+      "title_zh_short": "絲印文字編修、標籤藝術、腳位圖與工程文件匯出",
+      "title_en": "Silkscreen, Labels, Pinouts & Documentation",
+      "intro_zh": "自動避障排位號、批次調整文字、產生反白字卡／QR Code、匯出多頁組裝 PDF、彩色腳位卡與專案內嵌筆記。"
+    },
+    {
+      "key": "render_art",
+      "type": "plugin",
+      "title_zh_full": "1.11 3D 渲染、影像動畫匯出與跨軟體美術協作",
+      "title_zh_short": "3D 渲染、影像動畫匯出與跨軟體美術協作",
+      "title_en": "3D Rendering, Animation & Vector Artwork",
+      "intro_zh": "製作 Blender 寫實產品渲染、4K 光追預覽圖、360 度旋轉展示影片、Inkscape 雙向向量藝術協作與 Fritzing 零件匯出。"
+    },
+    {
+      "key": "import_localize",
+      "type": "plugin",
+      "title_zh_full": "1.12 外部 EDA 專案遷移、第三方元件庫匯入與專案本地化",
+      "title_zh_short": "外部 EDA 專案遷移、第三方元件庫匯入與專案本地化",
+      "title_en": "EDA Migration, Part Importers & Localization",
+      "intro_zh": "從 EAGLE / Protel 99SE 遷移舊專案、一鍵匯入五大第三方元件平台零件，以及將符號／封裝／3D 模型打包歸檔至專案本地。"
+    },
+    {
+      "key": "ai_toolkits",
+      "type": "plugin",
+      "title_zh_full": "1.13 AI 智慧設計助手、版本控制與綜合工具箱",
+      "title_zh_short": "AI 智慧設計助手、版本控制與綜合工具箱",
+      "title_en": "AI/MCP Copilots, Git & All-in-One Toolkits",
+      "intro_zh": "透過 MCP 與內嵌側邊欄引入 AI 輔助設計審查，以及整合 Git 版本控管、鑽孔定位與多合一高頻率 PCB 編輯工具箱。"
+    },
+    {
+      "key": "lib_general",
+      "type": "library",
+      "title_zh_full": "2.1 通用精選、創客入門與供應商元件庫",
+      "title_zh_short": "元件庫：通用精選、創客入門與供應商元件庫",
+      "title_en": "Libraries: General, Beginner & Vendor Collections",
+      "intro_zh": ""
+    },
+    {
+      "key": "lib_domain",
+      "type": "library",
+      "title_zh_full": "2.2 特定應用領域硬體庫（音訊、鍵盤滑鼠、模組與板邊 USB-C）",
+      "title_zh_short": "元件庫：特定應用領域硬體庫（音訊、鍵盤滑鼠、模組與板邊 USB-C）",
+      "title_en": "Libraries: Audio, Keyboards, Modules & Edge USB-C",
+      "intro_zh": ""
+    },
+    {
+      "key": "lib_standards",
+      "type": "library",
+      "title_zh_full": "2.3 國際標準、SPICE 模擬與經典電子雜誌風格符號庫",
+      "title_zh_short": "元件庫：國際標準、SPICE 模擬與經典電子雜誌風格符號庫",
+      "title_en": "Libraries: International Standards & Classic Magazines",
+      "intro_zh": ""
+    },
+    {
+      "key": "lib_companion",
+      "type": "library",
+      "title_zh_full": "2.4 外掛工作流配套專用封裝庫",
+      "title_zh_short": "元件庫：外掛工作流配套專用封裝庫",
+      "title_en": "Libraries: Plugin-Companion Footprints",
+      "intro_zh": ""
+    },
+    {
+      "key": "theme_dark",
+      "type": "colortheme",
+      "title_zh_full": "3.1 深色配色主題（Dark Themes，共 14 款）",
+      "title_zh_short": "配色主題：深色配色主題",
+      "title_en": "Color Themes: Dark Themes",
+      "intro_zh": ""
+    },
+    {
+      "key": "theme_light",
+      "type": "colortheme",
+      "title_zh_full": "3.2 淺色、手繪紙筆、復古雜誌與黑白列印主題（Light & Print Themes，共 6 款）",
+      "title_zh_short": "配色主題：淺色、手繪紙筆、復古雜誌與黑白列印主題",
+      "title_en": "Color Themes: Light, Hand-Drawn & Print Themes",
+      "intro_zh": ""
+    }
+  ],
+  "packages": {
+    "com.github.bennymeg.JLC-Plugin-for-KiCad": {
+      "category": "fab_export",
+      "description_zh": "嘉立創（JLCPCB）第三方熱門製造工具箱：一鍵匯出符合嘉立創規範的 Gerber、鑽孔檔、BOM 物料表與 SMT 貼片座標檔（CPL），並支援自動／手動補正元件旋轉角度偏移。"
+    },
+    "com.github.yaqwsx.kikit": {
+      "category": "fab_export",
+      "description_zh": "極具代表性的 KiCad 自動化與拼板神器：支援規則與異形板自動拼板（V-Cut、郵票孔、工藝邊）、依各大板廠預設值自動匯出製造檔、多板專案管理與展示頁生成（搭配 CLI 與外掛介面）。"
+    },
+    "com.github.BPS-Corp.export-all": {
+      "category": "fab_export",
+      "description_zh": "全自動一鍵總匯出工具：點擊一次即可自動更新發佈日期，並同步產出原理圖 PDF、PCB 多視角 PDF（整合 Board2Pdf）、互動式 iBOM、STEP 3D 模型、3D 渲染圖與 KiKit JLCPCB 生產包。"
+    },
+    "com.github.g200kg.kicad-gerberzipper2": {
+      "category": "fab_export",
+      "description_zh": "輕量實用的生產打包工具（IPC 架構）：支援針對不同板廠預設規則，一鍵產出 Gerber、鑽孔 ZIP 壓縮包、BOM 與 POS 貼片座標檔。"
+    },
+    "com.github.asukiaaa.gerber-to-order": {
+      "category": "fab_export",
+      "description_zh": "多板廠 Gerber 打包器：一鍵依常見 PCB 打樣服務商（如 Elecrow、Seeed/FusionPCB、PCBWay、JLCPCB 等）的檔名規範產生專屬 Gerber 壓縮檔。"
+    },
+    "com.github.pcbway.PCBWay-Fabrication-Toolkit-for-KiCad": {
+      "category": "fab_export",
+      "description_zh": "PCBWay 本地生產檔案工具箱：一鍵在本地匯出符合 PCBWay 製造與 SMT 規範的 Gerber、IPC 網表、完整 BOM 與貼片座標（Pick and Place）壓縮檔。"
+    },
+    "com.github.pcbway.PCBWay-Plug-in-for-Kicad": {
+      "category": "fab_export",
+      "description_zh": "PCBWay 一鍵下單外掛：自動匯出 Gerber、IPC 網表、BOM 與座標檔並直接上傳至 PCBWay 網站進行打樣與組裝報價。"
+    },
+    "com.github.aislerhq.PushForKiCad": {
+      "category": "fab_export",
+      "description_zh": "歐洲板廠 AISLER 官方直連外掛：一鍵將專案的 Gerber、IPC 網表與物料資訊推送至 AISLER 進行快速打樣與組裝。"
+    },
+    "com.github.Huaqiu-Electronics.kicad-hqpcb-plugin": {
+      "category": "fab_export",
+      "description_zh": "華秋電路（HQ PCB）官方外掛：從 PCB 編輯器自動擷取板層與尺寸參數，在 KiCad 內即時詢價並一鍵匯出 Gerber、IPC 網表、BOM 與座標檔下單。"
+    },
+    "com.github.Huaqiu-Electronics.kicad-nextpcb-plugin": {
+      "category": "fab_export",
+      "description_zh": "NextPCB（華秋海外品牌）一鍵報價與下單外掛：自動擷取板材參數、在 KiCad 內即時報價，並匯出 Gerber、IPC 網表、BOM 與貼片檔送出打樣。"
+    },
+    "com.github.aivon-pcba.Aivon-Fabrication-Toolkit-for-KiCad": {
+      "category": "fab_export",
+      "description_zh": "AIVON 本地生產工具箱：一鍵將 Gerber、IPC 網表、BOM 與貼片座標檔打包儲存於本地資料夾，免除手動匯出缺漏風險。"
+    },
+    "com.github.aivon-pcba.aivon-plug-in-for-kicad": {
+      "category": "fab_export",
+      "description_zh": "AIVON 線上下單外掛：自動匯出 PCB 製造與 PCBA 組裝所需完整生產資料，一鍵傳送至 AIVON 線上快速報價。"
+    },
+    "com.github.Murali8051.Lioncircuits-PCB-Toolkit": {
+      "category": "fab_export",
+      "description_zh": "LionCircuits 製造匯出工具：一鍵產出符合 LionCircuits 命名規範的 Gerber、Excellon 鑽孔檔、組裝／採購雙版本 BOM、CPL 座標檔、IPC-D-356 測試網表與互動式 HTML BOM。"
+    },
+    "sierra.kicad.order": {
+      "category": "fab_export",
+      "description_zh": "美國板廠 Sierra Circuits 即時報價外掛：無須離開 KiCad 或手動轉出檔案，直接於編輯器內取得即時報價並下單。"
+    },
+    "com.github.sparkfun.SparkFunKiCadCAMmer": {
+      "category": "fab_export",
+      "description_zh": "SparkFun 出品的極簡 CAM 匯出工具：一鍵產生 PCB 的 Gerber 與鑽孔檔並自動打包為 ZIP。"
+    },
+    "com.github.sparkfun.SparkFunKiCadPanelizer": {
+      "category": "fab_export",
+      "description_zh": "SparkFun 出品的簡易拼板工具：快速將單片矩形 PCB 複製拼接成帶有 V-Score（V-Cut）分割線的多連板。"
+    },
+    "com.gitlab.open-hardware-designs.kicad-ec-registration": {
+      "category": "fab_export",
+      "description_zh": "Eurocircuits 對位框與鋼網產生器：自動沿真實板框外圍建立可折斷工藝框，加入符合 Eurocircuits `eC-registration` 標準的 Ø3 mm 定位孔與 `eC-stencil` Ø5 mm 鋼網定位輪廓。"
+    },
+    "com.stenchill.kicad": {
+      "category": "fab_export",
+      "description_zh": "3D 列印錫膏鋼網產生器：一鍵匯出助焊膏層（Paste）與板框，支援設定鋼網厚度、焊盤內縮補償與定位卡肩，透過 stenchill.com 產出可直接 3D 列印的 STL 與 3MF 鋼網模型。"
+    },
+    "com.github.fablabkerala.gerber2png-plugin-for-kicad": {
+      "category": "fab_export",
+      "description_zh": "匯出 Gerber 與鑽孔檔（可選 IPC-356 網表、BOM 與座標檔），並一鍵開啟 Gerber2Png 網頁應用程式進行視覺預覽與影像輸出。"
+    },
+    "com.gitlab.nextpcbofficial.NextPCB-Plug-in-for-Kicad": {
+      "category": "fab_export",
+      "description_zh": "NextPCB 舊版一鍵下單外掛（目前官方庫內無活躍發佈版本，建議改用 `NextPCB` 外掛）。"
+    },
+    "com.gitlab.nextpcbofficial.NextPCB-JP-Plug-in-for-Kicad": {
+      "category": "fab_export",
+      "description_zh": "NextPCB 日本站專用下單外掛，支援一鍵匯出製造與 SMT 檔案上傳購物車（目前官方庫內無活躍發佈版本）。"
+    },
+    "com.github.pcbgogo.PCBGOGO-Plug-in-for-Kicad": {
+      "category": "fab_export",
+      "description_zh": "PCBGOGO 一鍵打樣與 SMT 組裝下單外掛（目前官方庫內無活躍發佈版本）。"
+    },
+    "com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad": {
+      "category": "fab_export",
+      "description_zh": "PCBGOGO 日本站專用一鍵上傳與即時報價外掛（目前官方庫內無活躍發佈版本）。"
+    },
+    "com.github.volodask.dps-engraver": {
+      "category": "cnc_diy",
+      "description_zh": "居家自製 PCB 全流程工具：直接從 KiCad 驅動二極體雷射機（GRBL，燒除保護漆隔離線路與開綠漆）或 CNC 雕刻機（FluidNC，V 刀隔離銑削、鑽孔標記與帶連接橋板框切割），支援雙面板定位精靈與 Z 軸探針。"
+    },
+    "com.github.andresarmento.kicad2gcode": {
+      "category": "cnc_diy",
+      "description_zh": "免轉 Gerber 的 GRBL 1.1 G-code 產生器：提供雙按鈕直接將板框（Edge.Cuts）轉為多刀深與帶保留橋的銑削路徑，並將通孔焊盤以最近鄰路徑最佳化轉為鑽孔 G-code。"
+    },
+    "com.github.seigedigital.setholediameterpluginforkicad": {
+      "category": "cnc_diy",
+      "description_zh": "批次統一焊盤鑽孔孔徑工具：將全板所有通孔焊盤的孔徑一鍵設為固定值（預設 0.8 mm），專為手工蝕刻與手鑽 PCB 避免蝕刻中心點過大而偏鑽所設計。"
+    },
+    "org.openscopeproject.InteractiveHtmlBom": {
+      "category": "bom_sourcing",
+      "description_zh": "KiCad 社群最受歡迎的互動式 HTML BOM（iBOM）外掛：產生單一離線網頁，可雙向高亮對照物料清單與 PCB 正反面元件位置、搜尋篩選並勾選焊接進度，是手工焊接與打樣除錯必備工具。"
+    },
+    "com.github.vpkrishnakumar.pcb-assembly-guide": {
+      "category": "bom_sourcing",
+      "description_zh": "3D 步進式手工焊接導覽產生器：匯出單一 HTML 網頁，以 KiCad 原生 3D 模型逐步引導每次焊接一個零件，自動放大顯示數值與封裝，並以紅點醒目標示二極體陰極、正極與第 1 腳極性。"
+    },
+    "de.markh.kivar": {
+      "category": "bom_sourcing",
+      "description_zh": "多維度 PCBA 組裝變體（Assembly Variants）管理工具：依據元件欄位定義的變體規則，一鍵切換不同出貨版本的元件數值、自訂欄位、DNP（不貼件）屬性、錫膏開孔與個別 3D 模型顯示狀態。"
+    },
+    "vn.thanhduongvs.component-position": {
+      "category": "bom_sourcing",
+      "description_zh": "元件貼片座標（CSV）匯出工具（IPC 架構）：支援不貼件（DNP）過濾與自然序號排序（Natural Sorting），產出整潔標準的 SMT 座標檔。"
+    },
+    "com.github.Huaqiu-Electronics.kicad-hqsearch-plugin": {
+      "category": "bom_sourcing",
+      "description_zh": "華秋電子零件搜尋引擎：在 KiCad 內一鍵依製造商料號（MPN）或多維度參數查詢即時庫存、價格與供應鏈交期資訊。"
+    },
+    "com.github.usetraces.traces": {
+      "category": "bom_sourcing",
+      "description_zh": "元件選型採購與語意網表檢查整合工具：支援從 JLCPCB/LCSC、Digi-Key、Mouser 搜尋零件、批次編輯原理圖屬性、查閱規格書、匯入符號封裝並執行語意級網表檢查（需搭配本地 traces server）。"
+    },
+    "com.github.heronitec-solutions.kicomlib": {
+      "category": "bom_sourcing",
+      "description_zh": "KiComLib 企業零件資料管理客戶端：結合 KiCad HTTP Library 功能與網頁元件管理介面，集中維護製造商料號與代理商訂購編號（需搭配 KiComLibServer 實例）。"
+    },
+    "com.github.Huaqiu-Electronics.kicad-hqdfm-plugin": {
+      "category": "dfm_drc",
+      "description_zh": "華秋 HQ DFM 一鍵可製造性風險分析：在 KiCad 內檢查超過 10 類常見製造隱患，包含最小線距、焊盤間距、斷頭線、網格鋪銅、孔徑、孔到板邊距離等製程風險。"
+    },
+    "com.impedora.board-check": {
+      "category": "dfm_drc",
+      "description_zh": "離線高階板級檢查工具（補強原生 DRC 盲區）：在編輯器旁即時離線檢查未存檔設計的走線阻抗、回流路徑不連續、過孔殘段（Via Stubs）與常見首版硬體失誤，資料不外傳。"
+    },
+    "com.github.RakTikoo.kicad-preflight": {
+      "category": "dfm_drc",
+      "description_zh": "投板前飛行檢查（Pre-flight Check）：全面比對原理圖與 PCB 一致性（漏放或封裝不符、重複位號、游離零件）、BOM 合理性（缺料號、數量不符、DNP 錯誤）與離線零件採購風險標記。"
+    },
+    "com.github.danielboston38.prefab-gate": {
+      "category": "dfm_drc",
+      "description_zh": "投板守門員（Pre-fab Gate）：在專案副本上自動重新灌銅並執行 `kicad-cli` DRC 與原理圖一致性比對，將問題分級為「阻斷投板（Blocking）」與「外觀瑕疵（Cosmetic）」，絕不汙染原專案檔案。"
+    },
+    "com.github.f-blaze.velatrace": {
+      "category": "dfm_drc",
+      "description_zh": "下單前離線防呆快速檢查（IPC 架構）：約一秒內掃描 KiCad 10 電路板常見小失誤（如 LED 忘記串聯限流電阻、料號與封裝不匹配等），免費且完全離線執行。"
+    },
+    "com.github.Mage-Control-Systems-Ltd.NCCM": {
+      "category": "dfm_drc",
+      "description_zh": "網路類別間距矩陣（Net Class Clearance Matrix）：提供直覺的二維矩陣表格 GUI，快速設定與自動產生不同 Net Class 之間的自訂安全間距規則（Custom Rules）。"
+    },
+    "com.github.TheJigsApp.kicadtestpoints-pcm": {
+      "category": "dfm_drc",
+      "description_zh": "測試點報表產生器：讀取焊盤的測試點（Testpoint）製造屬性，自動彙整焊盤編號、網路名稱、電氣特性與板面座標並輸出為標準 JigsApp 試算表報表，方便治具設計。"
+    },
+    "app.freerouting.kicad-plugin": {
+      "category": "autoroute",
+      "description_zh": "經典開源自動佈線器 Freerouting 官方整合外掛：將 PCB 自動匯出並呼叫 Freerouting 進行多層自動走線後導回 KiCad（同時支援 IPC 與 SWIG，新版需安裝 Java JRE 25）。"
+    },
+    "com.github.drandyhaas.kicadroutingtools": {
+      "category": "autoroute",
+      "description_zh": "Rust 原生核心加速的高速 A* 自動佈線工具（比純 Python 快約 10 倍）：支援多層八方向走線、自動打過孔、具姿態感知的差分對自動佈線、拆線重佈（Rip-up & Reroute）與 BGA/QFP 扇出。"
+    },
+    "com.github.bbenchoff.orthoroute": {
+      "category": "autoroute",
+      "description_zh": "GPU 加速自動佈線器（IPC 架構）：在曼哈頓網格上採用 PathFinder 協商擁塞演算法，內建互動式檢視器並遵守禁止佈線區（Keepout），支援 NVIDIA CUDA 與 Apple MLX 硬體加速。"
+    },
+    "com.github.michaelgaylor.tracklayer": {
+      "category": "autoroute",
+      "description_zh": "精確幾何與網格雙引擎自動佈線器：支援任意銅層數，其「幾何形狀引擎（Shape Engine）」能精確貼合障礙物安全間距對角穿梭狹窄通道，完成後自動重灌鋪銅且可單步復原（Undo）。"
+    },
+    "com.infernoembedded.vulcans-trials": {
+      "category": "autoroute",
+      "description_zh": "Vulkan GPU + 多執行緒 CPU 自動擺放與自動佈線二合一工具：結合具備原理圖拓撲感知的平行回火模擬退火自動擺放（Auto-Placer），以及 Vulkan GPU 加速的動態推擠多層自動佈線器。"
+    },
+    "vn.thanhduongvs.fanout-tool": {
+      "category": "autoroute",
+      "description_zh": "高密度 IC 自動扇出（Escape Routing / Fanout）工具（IPC 架構）：針對 SOIC、QFN、QFP 與 BGA 封裝提供三段式走線演算法、交錯排列與完整參數控制，一鍵產出無 DRC 錯誤的扇出走線與過孔。"
+    },
+    "com.github.mitxela.kicad-round-tracks": {
+      "category": "autoroute",
+      "description_zh": "走線圓弧化工具：以細分線段或原生圓弧演算法將折線走線平滑圓角化，非常適合軟板（FPC）抗撕裂設計或打造流線型藝術電路板。"
+    },
+    "com.github.yuri-ncs.t-junction-teardrops": {
+      "category": "autoroute",
+      "description_zh": "T 型交接處淚滴補強工具：彌補 KiCad 原生僅在線寬變化處加淚滴的限制，自動為同層同網路的 T 型走線轉角填補銅箔圓角（T-junction Teardrops），提升蝕刻與機械可靠度。"
+    },
+    "com.github.tnaegele.kicad-cut-tracks-at-line": {
+      "category": "autoroute",
+      "description_zh": "走線批次截斷工具：繪製一條輔助參考線，即可將所有選取的走線在與該線相交處精準批次切斷，大幅加速匯流排修線效率。"
+    },
+    "com.github.MitjaNemec.SwapStubs": {
+      "category": "autoroute",
+      "description_zh": "引腳飛線與原理圖標籤同步交換工具：在 PCB 佈局時交換兩個引腳的連接飛線，並自動回寫同步對調原理圖上的網路標籤（Net Labels），保持圖板一致（適合 MCU/FPGA 腳位最佳化）。"
+    },
+    "com.gitlab.mgyger.oktizer": {
+      "category": "autoroute",
+      "description_zh": "復古八角形焊盤與過孔美化工具：透過修改焊盤或疊加銅區產生帶有八角導角外觀的焊盤與過孔，重現經典《Elektuur / Elektor》雜誌電路板風格。"
+    },
+    "vn.onekiwi.length-matching": {
+      "category": "autoroute",
+      "description_zh": "【已下架 Delisted】走線長度計算與等長輔助工具（目前官方庫已清空版本）。"
+    },
+    "com.github.jOaSbA.via-stitching": {
+      "category": "via_copper",
+      "description_zh": "跨層鋪銅過孔縫合工具（支援 KiCad 6–10 與 IPC API）：自動在指定網路（如上下層 GND 鋪銅）的重疊區域填入網格縫合過孔，支援通孔、微盲埋孔與安全間距檢查。"
+    },
+    "com.github.mey-26.kicad-blind-via-stitching": {
+      "category": "via_copper",
+      "description_zh": "進階過孔縫合預覽與批次編輯工具（IPC 架構）：依選取銅層跨度自動決定通孔、盲孔、埋孔或微孔，支援方格、交錯、六角蜂巢、外圍護欄等多種排列，並可批次篩選、修改與刪除既有過孔。"
+    },
+    "com.github.z2labs.z2viacolino": {
+      "category": "via_copper",
+      "description_zh": "DRC 優先的自適應智慧過孔縫合工具：先鋪設標準間距網格，再自動針對尚未覆蓋的縫隙以 1/2 與 1/4 間距自適應加密，同時保護內層電源平面不被打斷，並提供草稿預覽確認後再寫入。"
+    },
+    "com.github.weirdgyn.viastitcher": {
+      "category": "via_copper",
+      "description_zh": "銅區縫合過孔產生器：在選取的鋪銅區內以可調間距、偏移或隨機抖動陣列填入縫合過孔，具備實心銅箔驗證、間距檢查與一鍵清除既有縫合孔功能。"
+    },
+    "com.github.adamws.kicad-via-patterns": {
+      "category": "via_copper",
+      "description_zh": "多樣化過孔陣列工具（支援 IPC 與 SWIG）：依據多種幾何排列模式快速在板面上批次放置過孔陣列。"
+    },
+    "com.github.ozzysv.viafence": {
+      "category": "via_copper",
+      "description_zh": "走線屏蔽過孔護欄（Via Fence）產生器：沿選取的走線、圓弧、T 型分支或封閉迴路兩側自動排列接地屏蔽過孔，強化射頻接地、回流控制與 EMI 電磁屏蔽。"
+    },
+    "ch.ethz.atuzlak.splitplane": {
+      "category": "via_copper",
+      "description_zh": "內層多電源平面自動分割工具（IPC 架構）：當多個電源共用同一內層時，自動依據各電源的過孔與通孔焊盤分佈計算互不重疊、各自連續且避開異網過孔的鋪銅分割區，預覽後單步寫入。"
+    },
+    "com.github.kicadlab.CopperFiller": {
+      "category": "via_copper",
+      "description_zh": "空白區非導通平衡銅填充工具：自動在當前銅層的空白處填入獨立不導通的平衡銅圖案（Thieving / Dummy Copper），減少蝕刻液消耗並維持多層板壓合與電鍍厚度均勻。"
+    },
+    "com.github.JohnHryb.ThermalReliefVia": {
+      "category": "via_copper",
+      "description_zh": "可焊接散熱花焊盤過孔替換工具：將位於大面積鋪銅上的選取過孔替換為相同尺寸的散熱連接（Thermal Relief）封裝並移除原過孔，方便 DIY 板在過孔上焊接跳線或鉚釘而不因散熱過快無法上錫。"
+    },
+    "com.github.MitjaNemec.ReplicateLayout": {
+      "category": "placement",
+      "description_zh": "多通道階層式佈局複製神器：在完成其中一個階層子圖（Hierarchical Sheet）的元件擺放、走線、過孔與鋪銅後，一鍵將相同佈局完整複製到其他所有相同子圖實例（如多聲道音訊、多相電源）。"
+    },
+    "com.github.MitjaNemec.SaveRestoreLayout": {
+      "category": "placement",
+      "description_zh": "跨專案階層子圖佈局存檔與還原工具：將單一階層子圖對應的局部 PCB 佈局匯出儲存為模組片段（Snippet），日後可在採用相同子圖原理圖的其他專案中直接還原重用。"
+    },
+    "com.github.mey-26.kicad-layout-clone": {
+      "category": "placement",
+      "description_zh": "彈性選取式重複電路複製工具（IPC 架構）：不強制依賴階層子圖，可透過連線拓撲比對或純封裝／數值比對，將錨點相對擺放位置與本地封裝編修精準複製到指定的目標元件群組。"
+    },
+    "com.github.ducky64.SubLayout": {
+      "category": "placement",
+      "description_zh": "子佈局儲存、載入與通道複製工具：支援階層子圖佈局在同板多通道複製，或另存為獨立 `.kicad_pcb` 檔案分開編輯後再載入（亦相容無原理圖但含階層時間戳的網表流程）。"
+    },
+    "com.github.gauravmm.hierarchicalpcb": {
+      "category": "placement",
+      "description_zh": "子原理圖綁定子 PCB 強制同步工具：在子原理圖檔案旁定義對應的子 PCB 佈局檔，外掛會自動將該子佈局傳遞套用至最終總板，最大化硬體模組重用性。"
+    },
+    "com.github.officialdyray.projectinstances": {
+      "category": "placement",
+      "description_zh": "跨專案實例化重用工具：將另一個獨立 KiCad 子專案的原理圖作為子圖引入主專案，並在主 PCB 上無限次複製該子專案的完整 PCB 佈局。"
+    },
+    "com.github.Sajitha-Aldeniya.KiCAD-Schematic-Blocks-Plugin": {
+      "category": "placement",
+      "description_zh": "原理圖電路區塊（Schematic Blocks）收藏庫：將常用的原理圖局部電路複製命名並儲存為區塊，方便在同專案或跨專案中隨時貼上重用，大幅縮短繪圖時間。"
+    },
+    "com.github.MitjaNemec.PlaceFootprints": {
+      "category": "placement",
+      "description_zh": "封裝幾何陣列排列工具：將連號元件或多個階層子圖的封裝，快速依直線、圓環或矩陣網格整齊排列（如環形時鐘 LED、排針陣列），並確保與原理圖完全同步。"
+    },
+    "com.github.sagarHackeD.PlaceBySchKiCad": {
+      "category": "placement",
+      "description_zh": "依原理圖相對位置自動擺放封裝：讀取元件在原理圖上的座標拓撲，自動在 PCB 上按相同邏輯相對位置初步擺放封裝，大幅加速大型電路的初始分群佈局。"
+    },
+    "com.github.TheJigsApp.kicad-parts-placer-pcm": {
+      "category": "placement",
+      "description_zh": "試算表宣告式元件精準定位工具：透過試算表批次控制元件的座標移動、旋轉、翻面與鏡射，適合需嚴格受版本控制的機構件對位、固定外型規格板與測試治具陣列。"
+    },
+    "com.github.jacmie.PosOrient": {
+      "category": "placement",
+      "description_zh": "封裝座標與角度互動式表格管理器：以資料表雙向連動檢視與批次修改 PCB 上元件或群組的 X/Y 座標與旋轉角度，支援排序與點擊跳轉定位。"
+    },
+    "com.github.sagarHackeD.SnapToGridKiCAD": {
+      "category": "placement",
+      "description_zh": "批次對齊格點工具：一鍵將所有選取的元件封裝自動吸附對齊至最近的網格點（Grid Point），解決不同公英制混用造成的微小座標偏移。"
+    },
+    "org.openscopeproject.TransformIt": {
+      "category": "placement",
+      "description_zh": "自由變形批次處理工具：如同繪圖軟體的變形工具，支援對 PCB 編輯器中的圖形、走線、鋪銅與封裝進行批次縮放、調整尺寸、旋轉與原地鏡射。"
+    },
+    "com.github.adamws.kicad-kbplacer": {
+      "category": "generators",
+      "description_zh": "機械鍵盤設計自動化首選外掛：支援讀取 `kle-ng`、`ergogen` 與 `VIA` 等鍵盤配置描述檔，自動完成按鍵軸座、二極體與穩定器的精準擺放、角度旋轉及矩陣走線。"
+    },
+    "com.github.gauravmm.kleplacement": {
+      "category": "generators",
+      "description_zh": "KLE 鍵盤佈局擺放工具：依據 Keyboard-Layout-Editor（KLE）規格自動擺放按鍵封裝，且僅移動位置不正確的按鍵，方便微調與交換鍵位。"
+    },
+    "com.github.black-ghost-off.autoled": {
+      "category": "generators",
+      "description_zh": "影像形狀 LED 矩陣自動填充器：載入 SVG、PNG、BMP 或 JPG 圖片並二值化後，自動在輪廓內以指定間距鋪滿 WS2812B、SK6812 或 SMD LED 二維陣列，同步輸出原理圖、PCB 與燈珠座標映射表。"
+    },
+    "de.jaseg.kicoil": {
+      "category": "generators",
+      "description_zh": "任意外型平面電感產生器：支援圓形、矩形、扇形預設與匯入自訂 SVG 輪廓，可產生平面螺旋線圈（Spiral）、環形線圈（Toroid）及其混合過渡型態的封裝。"
+    },
+    "com.github.DIaLOGIKa-GmbH.kicad-coil-creator": {
+      "category": "generators",
+      "description_zh": "單層與多層 PCB 線圈產生器：透過圖形介面設定層數、線寬與幾何尺寸，直接在板面上生成多層平面電感線圈或匯出為封裝，適用於感測器、無線充電與電磁致動設計。"
+    },
+    "com.github.SK-Electronics-Consulting.kicad-coil-generators": {
+      "category": "generators",
+      "description_zh": "PCB 走線電感封裝精靈套件：內建多種封裝產生精靈（Footprint Wizards），可快速參數化生成各類 PCB 平面走線電感。"
+    },
+    "com.github.cooked.kimotor": {
+      "category": "generators",
+      "description_zh": "PCB 定子平面馬達參數化設計工具：協助計算並自動生成印刷電路板無刷平面馬達（PCB Motor）的繞組線圈與定子幾何佈局。"
+    },
+    "de.jaseg.kimesh.plugin": {
+      "category": "generators",
+      "description_zh": "硬體防拆安全網格（Tamper-detection Security Mesh）產生器：自動在指定保護區域鋪設兩條以上高密度曲折交織的防拆偵測走線，用於高安全性硬體防物理探測（需搭配 `KiMesh` 封裝庫使用）。"
+    },
+    "com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard": {
+      "category": "generators",
+      "description_zh": "旋鈕刻度前面板封裝精靈：參數化定義開孔、主副刻度線、圓弧填充與中心定位輔助圓，快速產出音響、合成器或儀表板的 PCB 前面板旋鈕刻度圖騰。"
+    },
+    "com.github.HaydenHu.Space-Filling-Curve": {
+      "category": "generators",
+      "description_zh": "空間填充曲線產生器：可在方形、圓形或矩形外框內自動生成希爾伯特（Hilbert）、摩爾（Moore）與皮亞諾（Peano）分形空間填充曲線，適用於加熱板、小型分形天線或藝術板。"
+    },
+    "com.github.spice-projects.kicad-xyce-plugin": {
+      "category": "sim_sipi_rf",
+      "description_zh": "Sandia 國家實驗室 Xyce 高效能電路模擬整合外掛：直接在 KiCad 原理圖編輯器設定並執行大型平行 SPICE 相容模擬（暫態、交流、直流工作點、雜訊與 FFT 頻譜分析）。"
+    },
+    "com.gitlab.egloff-studio.z0-field-solver": {
+      "category": "sim_sipi_rf",
+      "description_zh": "本地 2D 電磁場阻抗求解器（IPC 架構，內建中文介面）：讀取板層疊構，以拉普拉斯方程與高斯積分精確反算單端（Z0）與差分（Zdiff）目標阻抗所需的線寬與線距，自動寫入 Net Class 並檢查已佈走線。"
+    },
+    "com.gitlab.egloff-studio.z0-wavelab": {
+      "category": "sim_sipi_rf",
+      "description_zh": "已佈線電路板高速訊號實驗室（IPC 架構，內建中文介面）：提供網路長度／換層／直角／差分偏斜檢查、1D TDR 時域反射波傳播動畫（MP4）、製程公差蒙地卡羅良率模擬與參考平面跨分割 2D 分析。"
+    },
+    "com.github.drewsum.kipi": {
+      "category": "sim_sipi_rf",
+      "description_zh": "3D 電源完整性（PI）模擬分析器（IPC 架構）：在真實銅箔 3D 視圖上顯示直流 IR 壓降、電流密度流向箭頭、過孔電流與焦耳熱溫升；並支援交流 PDN 頻域阻抗曲線與去耦電容網路目標阻抗分析。"
+    },
+    "com.github.riehlies.kisi": {
+      "category": "sim_sipi_rf",
+      "description_zh": "訊號與電源完整性（SI/PI）瀏覽器分析工具（IPC 架構）：一鍵在獨立本地網頁檢視器中檢查各 Net Class 走線阻抗、高速介面通道損耗／眼圖／偏斜、串擾（Crosstalk）、穩壓鏈直流壓降與 PDN 阻抗。"
+    },
+    "com.github.mey-26.pcb-heatmap": {
+      "category": "sim_sipi_rf",
+      "description_zh": "多層直流電流、壓降與板面穩態溫度熱力圖分析（KiCad 10 本地運算）：在儲存的 PCB 視圖上指定電壓源、電流負載與元件發熱功率，互動式檢視各層電流密度、壓降、銅損與預估溫度分佈。"
+    },
+    "com.github.z2labs.z2ems": {
+      "category": "sim_sipi_rf",
+      "description_zh": "PCB 全波電磁模擬外掛（基於 openEMS FDTD，IPC 架構）：直接在 PCB 編輯器選取焊盤定義連接埠、套用板廠層疊（如 JLCPCB 2/4 層預設）、預覽網格，計算 S 參數並視覺化板面電流與電壓分佈。"
+    },
+    "com.github.sijah.kicad2ant": {
+      "category": "sim_sipi_rf",
+      "description_zh": "板載印刷天線自動電磁模擬（KiCad 10+）：自動讀取天線封裝銅箔、GND 鋪銅過孔、層疊與板框並呼叫 openEMS / Octave 計算 S11 反射係數、輸入阻抗、-10 dB 頻寬、增益與輻射場型。"
+    },
+    "org.lwtech.lw-antenna-check": {
+      "category": "sim_sipi_rf",
+      "description_zh": "PCB 天線駐波比與效率分析工具：搭配免費的 LW RF Studio（內含 openEMS 求解器），計算當前開啟電路板上天線的 VSWR、輻射效率與增益。"
+    },
+    "com.github.tobiglaser.KiPEX": {
+      "category": "sim_sipi_rf",
+      "description_zh": "PCB 銅箔寄生電阻與電感萃取工具（IPC 架構）：對接 FastHenry 三維場求解器，將選取的網路、焊盤與電流迴路轉為模型進行頻率掃描，呈現 R/L 參數表並匯出可直接模擬的 SPICE 子電路。"
+    },
+    "com.github.Steffen-W.KiCad-Parasitics": {
+      "category": "sim_sipi_rf",
+      "description_zh": "走線兩點間寄生參數估算工具（支援 IPC 與 SWIG）：在 PCB 上標記兩個焊盤或端點，自動計算該段連線的直流電阻並估算寄生電感值，輔助佈局後模擬。"
+    },
+    "com.github.easyw.kicad-rf-tools": {
+      "category": "sim_sipi_rf",
+      "description_zh": "射頻與微波設計工具組（RF-Tools）：整合走線導圓角、焊盤與走線漸變錐形（Taper）、防焊開窗擴展、精確走線長度計算、屏蔽過孔護欄與走線淨空區產生器。"
+    },
+    "com.github.miniprojectdiy.kicad-auto-silkscreen": {
+      "category": "silk_docs",
+      "description_zh": "智慧絲印位號自動避障擺放（IPC 架構，支援簡中／英文介面）：按上→左→右→下優先順序將位號緊貼元件外框（Courtyard）排列，自動避開焊盤、過孔、板邊與其他絲印，單步即可復原。"
+    },
+    "com.github.sijah.center-silk-ref": {
+      "category": "silk_docs",
+      "description_zh": "絲印位號批次置中與調整工具（支援 KiCad 9/10 IPC API）：在單一對話框內依萬用字元篩選或選取範圍，批次將位號置中／定位、顯示／隱藏並統一字體大小，所有變更合併為單一復原步驟。"
+    },
+    "com.github.ozzysv.footprinttexttools": {
+      "category": "silk_docs",
+      "description_zh": "封裝文字批次編輯工具（IPC 架構）：針對選取封裝或全板批次調整文字所在圖層、字高尺寸、偏移座標、自訂欄位顯示與背面鏡射對齊（改良自 TextPostionSize）。"
+    },
+    "com.github.HaydenHu.kicad-text-postion-size": {
+      "category": "silk_docs",
+      "description_zh": "文字大小與位置批次設定工具：強化 KiCad 內建文字屬性編輯能力，批次統一多顆元件位號與數值文字的尺寸與相對位置。"
+    },
+    "com.github.ulikoehler.kicad-bulk-hide-silkscreen-designators": {
+      "category": "silk_docs",
+      "description_zh": "選取元件絲印位號快速隱藏工具：一鍵隱藏目前所選取封裝上的所有絲印參考位號（Reference Designators），適合高密度板局部清理。"
+    },
+    "com.github.joelsa.kicad-hide-references-plugin": {
+      "category": "silk_docs",
+      "description_zh": "全板絲印位號一鍵切換顯示／隱藏：單擊按鈕即可隱藏整張 PCB 的所有參考位號；若目前已全部隱藏，再次點擊則全部恢復顯示。"
+    },
+    "com.github.gregdavill.KiBuzzard": {
+      "category": "silk_docs",
+      "description_zh": "自訂字型反白標籤貼紙產生器（致敬 Eagle Buzzard）：支援任意 TrueType 字型渲染圓角反白方框、引腳反相標記與上下標符號，產生精美的絲印／銅層標籤封裝。"
+    },
+    "com.github.mrcpuddington.kobeestudio": {
+      "category": "silk_docs",
+      "description_zh": "多功能 PCB 標示、QR Code 與條碼工作坊（IPC 架構）：在絲印、銅層或防焊層建立可編輯的參數化標籤、常用電子認證／警示圖示、排針功能覆蓋框（Header Overlays）、元件引出標註、自訂 SVG、QR Code 與條碼。"
+    },
+    "com.gitlab.dennevi.Board2Pdf": {
+      "category": "silk_docs",
+      "description_zh": "高自由度多頁 PCB PDF 匯出工具（支援 IPC 與 SWIG）：可自訂多個頁面範本（自由組合欲顯示的圖層、正反視角與自訂配色），一鍵產出專業的多頁組裝圖與檢視用 PDF 文件。"
+    },
+    "com.github.lou270.pinout-image-generator": {
+      "category": "silk_docs",
+      "description_zh": "開發板彩色腳位圖（Pinout Diagram）產生器：自動擷取當前電路板的焊盤位置、網路名稱與 Net Class，在板面俯視渲染圖旁疊加彩色分類功能標籤並輸出精美 SVG/影像（如 Arduino/樹莓派風格腳位卡）。"
+    },
+    "com.github.cgrassin.kicad-pinout-generator": {
+      "category": "silk_docs",
+      "description_zh": "軟硬體協同腳位表匯出工具：從 PCB 擷取元件接腳連接資訊，自動轉出為文件表格（Markdown、HTML、CSV、WireViz）或韌體／FPGA 程式碼定義（C/C++ enum 與 `#define`、MicroPython 字典、Xilinx XDC、Microsemi PDC）。"
+    },
+    "com.pcbtools.kinotes": {
+      "category": "silk_docs",
+      "description_zh": "內嵌於 KiCad 的智慧工程筆記（KiNotes）：支援自動存檔、工時追蹤與 Smart-Link 智慧連動（點擊筆記中的 `R1`、`U3` 等位號即可直接在圖面上高亮定位該元件），讓設計決策隨專案保存。"
+    },
+    "com.ahmedmikatonik.kisidian": {
+      "category": "silk_docs",
+      "description_zh": "Obsidian 風格專案內嵌 Markdown 筆記本：提供雙欄即時預覽 Markdown 編輯器與深色模式，將硬體設計筆記直接以相對路徑保存在 PCB 專案資料夾內。"
+    },
+    "com.github.kerstensrobin.kicad-breadboard": {
+      "category": "silk_docs",
+      "description_zh": "虛擬麵包板接線與網表即時驗證教學工具：專為基礎電子學課程設計，在繪製完原理圖後可於虛擬麵包板上擺放零件與拉杜邦跳線，並即時對照原理圖網表驗證接線是否正確。"
+    },
+    "com.github.30350n.pcb2blender": {
+      "category": "render_art",
+      "description_zh": "KiCad 轉 Blender 電影級產品渲染工作流：一鍵將 PCB 與完整元件色彩材質匯出為 `.pcb3d` 檔，搭配 Blender 外掛即可在幾分鐘內製作逼真的商業級產品渲染圖與動畫。"
+    },
+    "com.max-eelabs.kipng.preview": {
+      "category": "render_art",
+      "description_zh": "4K 高畫質 3D 預覽與渲染圖快速匯出（IPC 架構）：支援直接預覽未存檔變更，內建多種防焊綠漆顏色、背景與長寬比預設集，一鍵輸出高達 4K 解析度的光線追蹤或視埠 PNG 渲染圖。"
+    },
+    "com.alsoknownasfoo.spinrender": {
+      "category": "render_art",
+      "description_zh": "PCB 3D 旋轉展示動畫產生器：在 KiCad 內透過幾次點擊即可自動渲染電路板 360 度旋轉的展示影片、GIF 動圖或連續影像序列，非常適合專案作品集、群眾募資與社群展示。"
+    },
+    "com.github.tobiglaser.KiPNG": {
+      "category": "render_art",
+      "description_zh": "無外部依賴的 2D 視區 PNG 快速匯出工具（IPC 架構）：預設以 `Edge.Cuts` 板框為範圍，亦可先選取任意矩形／圖形作為裁切視區，自訂 DPI 直接從 PCB 編輯器匯出清晰 PNG 圖檔。"
+    },
+    "com.github.jarrettr.stretch": {
+      "category": "render_art",
+      "description_zh": "KiCad ↔ Inkscape SVG 雙向藝術設計橋樑：將佈局匯出為 SVG 至向量繪圖軟體 Inkscape 進行自由曲線走線與藝術排列（如花朵狀排列上千顆 LED），再無損導回 KiCad 繼續修改電氣連接。"
+    },
+    "com.github.SteveMayze.pcb2fritzing": {
+      "category": "render_art",
+      "description_zh": "KiCad PCB 轉 Fritzing 零件匯出器（IPC 架構）：自動擷取電路板的封裝、外部焊盤與板框外觀，生成可直接匯入 Fritzing 教學接線圖使用的 `.fzp` 零件檔與多視圖 SVG。"
+    },
+    "com.github.Steffen-W.impartGUI": {
+      "category": "import_localize",
+      "description_zh": "五大平台第三方元件庫一鍵匯入工具（支援 IPC 與 SWIG）：可將從 Octopart、SamacSys、UltraLibrarian、SnapEDA 與立創 EasyEDA 下載的零件包自動轉換並匯入為 KiCad 符號、封裝與 3D 模型。"
+    },
+    "com.github.mey-26.library-importer": {
+      "category": "import_localize",
+      "description_zh": "離線第三方零件包預覽與管理匯入器（KiCad 10）：支援本地 ZIP 或資料夾檢視符號、封裝與內嵌即時 3D 預覽（含 1.6 mm 樣本板），檢查命名衝突並自動備份後安全匯入自訂分類庫。"
+    },
+    "com.github.z2labs.eagle-exhumer": {
+      "category": "import_localize",
+      "description_zh": "Autodesk EAGLE 舊專案一鍵遷移與自動修復品管工具（KiCad 10）：支援 EAGLE 6.x–9.x XML 及 4.x/5.x 二進位 `.sch`/`.brd`，呼叫原生匯入器後自動修補破圖與歷史缺陷，並與原始檔及 Gerber 嚴格比對品管。"
+    },
+    "com.github.jmribault-perso.protel-to-kicad": {
+      "category": "import_localize",
+      "description_zh": "Protel 99SE 老舊專案完整遷移工具（KiCad 10）：可直接解開 Protel 99SE `.ddb` 設計資料庫或獨立檔案，轉換 ASCII／二進位原理圖、PCB 3.0/4.0 圖檔與內嵌符號封裝庫，並產出遷移核對報告。"
+    },
+    "com.github.jOaSbA.localize-dependencies": {
+      "category": "import_localize",
+      "description_zh": "可逆式專案依賴一鍵本地化工具（KiCad 10 IPC 架構）：將所有外部符號、封裝與 3D 模型複製至專案本地庫並更新所有參照，讓原理圖、PCB、3D 檢視與 STEP 匯出在任何未裝第三方庫的電腦皆可正常運作，且支援還原。"
+    },
+    "com.github.adrianwest.bakery": {
+      "category": "import_localize",
+      "description_zh": "專案元件與規格書全面本地化工具（Bakery）：自動將專案用到的全域符號、封裝、3D 模型與 Datasheet 複製到專案專屬本地庫並解除外部依賴，確保長期版本穩定與完整可攜性。"
+    },
+    "com.github.MitjaNemec.Archive3DModels": {
+      "category": "import_localize",
+      "description_zh": "3D 模型本地歸檔工具：自動將電路板所用到的所有外部 3D 模型複製到專案資料夾下的本地子目錄，並重新映射封裝內的模型路徑，確保專案跨電腦開啟不缺模型。"
+    },
+    "com.github.copperpour.copperpour": {
+      "category": "ai_toolkits",
+      "description_zh": "基於 MCP（Model Context Protocol）的 AI 輔助硬體設計平台（IPC 架構）：讓 Claude 等 AI 助手能直接讀寫與操作 KiCad 原理圖編輯、PCB 佈局、本地 Freerouting 佈線、JLCPCB 搜料、ERC/DRC 審查與製造匯出。"
+    },
+    "com.github.ssbullock.kicad-pilot": {
+      "category": "ai_toolkits",
+      "description_zh": "內嵌於原理圖與 PCB 編輯器側邊欄的 AI 工程副駕（支援 Claude Code、OpenAI Codex、Antigravity 等）：內建上百項工具，具備類似 Cursor 的即時變更審閱（一鍵接受／退回與原子級回滾）及互動式佈局規劃模式。"
+    },
+    "com.jannelectronics.pcb-tools": {
+      "category": "ai_toolkits",
+      "description_zh": "十合一互動預覽 PCB 工具箱（KiCad 10 IPC 架構，完整支援 `Ctrl+Z` 復原）：單一視窗整合過孔縫合、走線伴隨屏蔽孔、整板任意邊水平旋轉、走線圓角、阻抗估算、標籤與專案匯出等十項高頻工具。"
+    },
+    "com.github.samuelcicuitstudio.traceforge-kicad": {
+      "category": "ai_toolkits",
+      "description_zh": "高速訊號與佈局進階瑞士刀（KiCad 10）：整合訊號路徑時序分析、走線清理、圓角化、元件旋轉、絲印自動定位、免原理圖選取式佈局／走線克隆（含旋轉座標轉換與網路重映射）及確定性製造包輸出。"
+    },
+    "com.github.ozzysv.holefinder": {
+      "category": "ai_toolkits",
+      "description_zh": "PCB 鑽孔檢視與閃爍定位工具（KiCad 10 IPC 架構）：依鑽孔尺寸或所屬網路分組列出全板所有通孔焊盤與過孔，點擊項目即可將畫面自動置中並短暫閃爍高亮目標孔位。"
+    },
+    "com.github.adamws.kicad-git": {
+      "category": "ai_toolkits",
+      "description_zh": "PCB 編輯器內建 Git 版本控制工具：無須切換至終端機，直接從 KiCad PCB 編輯視窗執行常用的 Git 版本控管操作。"
+    },
+    "com.github.easyw.kicad-action-tools": {
+      "category": "ai_toolkits",
+      "description_zh": "實用 PCB 動作工具組（pcb-action-tools）：包含焊環寬度檢查器（Annular Ring Checker）、選取封裝對齊格點、製造座標輸出、選取圖形批次搬移圖層，以及缺失 3D 模型檢查功能。"
+    },
+    "com.github.jsreynaud.kicad-action-scripts": {
+      "category": "ai_toolkits",
+      "description_zh": "經典 PCB 動作腳本集：提供工具列過孔縫合（Via Stitching）與圓形鋪銅區域建構器（Circular Zone Builder）等實用幾何輔助功能。"
+    },
+    "com.github.sparkfun.SparkFun-KiCad-Libraries": {
+      "category": "lib_general",
+      "description_zh": "SparkFun 官方精選元件庫：收錄 SparkFun 開發板長年實證常用的各類元件，結合 KiCad 標準零件、SparkFun 專屬優化封裝與開源 3D 模型。"
+    },
+    "org.fabcloud.gitlab.electronics.kicad": {
+      "category": "lib_general",
+      "description_zh": "全球 Fab Lab 創客實驗室標準庫（KiCad FabLib）：與全球超過 2,000 間 Fab Lab 官方標準庫存（Fab Inventory）進行 1:1 零件映射，方便教學與在地快速打樣。"
+    },
+    "com.github.dawidcislo.alternate-kicad-library": {
+      "category": "lib_general",
+      "description_zh": "高可讀性美學強化元件庫：專為創客與業餘愛好者打造，重新設計更直覺美觀的原理圖符號與高辨識度 PCB 封裝，提升圖面閱讀體驗。"
+    },
+    "com.github.Sajitha-Aldeniya.KiCad-Simple-Libraries": {
+      "category": "lib_general",
+      "description_zh": "新手友善直覺命名元件庫：將常見電阻、電容等基礎零件直接以數值命名（如 `10k`、`100ohm`），降低初學者入門選用符號與封裝的門檻。"
+    },
+    "ar.com.smdelectronica.libreria": {
+      "category": "lib_general",
+      "description_zh": "阿根廷電子零件商 SMD Electrónica 官方整合庫：每顆零件皆已預先綁定原理圖符號、PCB 封裝與 3D 模型（VRML + STEP），涵蓋常用電阻電容、二極體、BJT/MOSFET 等。"
+    },
+    "com.github.circuitbreakersrobotics.CB-KiCAD-Libraries": {
+      "category": "lib_general",
+      "description_zh": "CircuitBreakers Robotics 新手入門常用電子零件庫（目前官方庫內無活躍發佈版本）。"
+    },
+    "com.github.4ms.4ms-kicad-lib": {
+      "category": "lib_domain",
+      "description_zh": "類比與數位音訊（DSP Audio）專業元件庫：由模組化合成器大廠 4ms Company 維護，收錄大量音訊電路專用 IC、電位器、插座符號與封裝，多數符號內建製造商與料號資訊。"
+    },
+    "com.github.perigoso.keyswitch-kicad-library": {
+      "category": "lib_domain",
+      "description_zh": "機械鍵盤軸體封裝大全：自動生成並涵蓋 Cherry MX（定位板與 PCB 固定）、Alps/Matias、MX+Alps 複合焊盤、凱華 Kailh Choc 矮軸等主流鍵盤軸體封裝。"
+    },
+    "com.github.openinput-fw.openinput-kicad-library": {
+      "category": "lib_domain",
+      "description_zh": "開源輸入裝置（電競滑鼠／軌跡球）專用庫：收錄光學追蹤感測器（Optical Sensors）、微動開關與滾輪編碼器等輸入周邊專用符號與封裝。"
+    },
+    "com.github.alarm-siren.arduino-kicad-library": {
+      "category": "lib_domain",
+      "description_zh": "Arduino 開發板模組符號與封裝庫：收錄大多數常見 Arduino 開發板與擴充模組的原理圖符號及母板插槽封裝，方便將 Arduino 直接作為子模組設計於載板上。"
+    },
+    "com.github.OpenSiFli.kicad-libraries": {
+      "category": "lib_domain",
+      "description_zh": "思澈科技（SiFli）SoC 與模組官方庫：包含 SiFli 低功耗藍牙／智慧穿戴晶片與模組系列的原理圖符號、依原廠規格書設計的建議焊盤封裝與 3D 模型。"
+    },
+    "com.github.anasmalas.pcb-edge-usb-c": {
+      "category": "lib_domain",
+      "description_zh": "免零件 PCB 板邊直插 USB Type-C 母座庫：利用 0.6 mm 或 0.8 mm 薄型 PCB 板邊金手指直接構成 USB-C 母座，提供 10 腳（純供電）、14 腳（含 USB 2.0 資料）與 24 腳完整版符號與封裝。"
+    },
+    "com.gitlab.franzee.kicad-addons.generic": {
+      "category": "lib_standards",
+      "description_zh": "國際標準通用積木與 SPICE 模擬符號庫：相容 IEC/IEEE/ANSI/DIN 等多國標準（含美規鋸齒電阻、彎曲電容、線圈電感與邏輯閘符號），適合電路模擬與自建零件基底。"
+    },
+    "com.gitlab.mgyger.elektuur": {
+      "category": "lib_standards",
+      "description_zh": "經典《Elektuur / Elektor》雜誌風格通用符號庫（mgyger 維護 KiCad 7+ 更新版）：針對新版 KiCad 更新的經典雜誌風格電路圖與 SPICE 模擬通用符號及封裝。"
+    },
+    "com.gitlab.franzee.kicad-addons.elektuur": {
+      "category": "lib_standards",
+      "description_zh": "經典《Elektuur / Elektor》雜誌風格通用符號庫（franzee 維護版）：重現 1970 末至 1990 初期經典歐系電子雜誌圓潤清晰的電路圖符號，接腳對齊 100 mil 格點，適合技術文件繪製與 SPICE 模擬。"
+    },
+    "com.github.tormyvancool.NuovaElettronica": {
+      "category": "lib_standards",
+      "description_zh": "義大利傳奇電子雜誌《Nuova Elettronica》復古符號庫：重現風靡歐洲數十年的經典義大利電子雜誌專屬原理圖符號風格。"
+    },
+    "com.github.yaqwsx.kikit-library": {
+      "category": "lib_companion",
+      "description_zh": "KiKit 拼板標註專用符號與封裝庫：提供 KiKit 自動拼板時在板面上放置郵票孔連接橋（Tab）、拼板基準點等標註所需的專用符號與封裝。"
+    },
+    "de.jaseg.kimesh.footprints": {
+      "category": "lib_companion",
+      "description_zh": "KiMesh 防拆安全網格專用封裝庫：搭配 `KiMesh` 外掛使用的端點與連接封裝套件。"
+    },
+    "com.github.buganini.kikakuka-footprints": {
+      "category": "lib_companion",
+      "description_zh": "Kikakuka 工作流專用封裝庫：提供 FreekiCAD 機構組裝對位用的 `CouplerFixed`、`CouplerMoving`、`CouplerAt` 耦合器封裝，以及製造規劃器用的變數與字串樣板封裝。"
+    },
+    "com.maximekahn.kicadmaxcolors": {
+      "category": "theme_dark",
+      "description_zh": "全編輯器統一深色主題（背景 `#1e1e1e`）：讓原理圖、符號編輯器、PCB 與封裝編輯器擁有完全一致協調的深色調色盤。"
+    },
+    "com.github.kevontheweb.tokyo-night-kicad-theme": {
+      "category": "theme_dark",
+      "description_zh": "移植自 VS Code 超人氣主題 Tokyo Night：以東京夜景霓虹為靈感的俐落深色配色。"
+    },
+    "com.github.clovergit.kicad-theme-skyline": {
+      "category": "theme_dark",
+      "description_zh": "靈感源自 Altium Circuit Studio 的科技感深色專業主題（Skyline）。"
+    },
+    "com.github.74th.kicad-highcontrast-monokai-theme.monokai-high-contrast": {
+      "category": "theme_dark",
+      "description_zh": "高對比度 Monokai 深色主題：強化走線與不同圖層間的色彩區隔度，降低長時間檢視高密度板的眼部疲勞。"
+    },
+    "com.github.alexanderbrevig.kicad-gruvbox-theme": {
+      "category": "theme_dark",
+      "description_zh": "將程式開發界極受歡迎的復古暖調深色主題 Gruvbox 移植至 KiCad。"
+    },
+    "com.github.pointhi.kicad-color-schemes.nord": {
+      "category": "theme_dark",
+      "description_zh": "北歐極簡冷色調 Nord 深色主題：採用低飽和冰藍與灰階基底，視覺柔和舒適。"
+    },
+    "com.github.pointhi.kicad-color-schemes.solarized-dark": {
+      "category": "theme_dark",
+      "description_zh": "經典 Solarized Dark 科學護眼深色主題（基於 Ethan Schoonover 色彩規範）。"
+    },
+    "com.github.pointhi.kicad-color-schemes.wdark": {
+      "category": "theme_dark",
+      "description_zh": "靈感源自 Atom / VS Code One Dark 的均衡深色主題（由 wykys 設計）。"
+    },
+    "com.github.alphaom33.kicad-rose-pine-theme": {
+      "category": "theme_dark",
+      "description_zh": "Rosé Pine 極簡低彩度松木玫瑰深色主題：兼具柔和質感與現代極簡風格。"
+    },
+    "net.lethalbit.arcana": {
+      "category": "theme_dark",
+      "description_zh": "深邃且色彩鮮明飽和高對比的現代深色主題（由 @lethalbit 設計）。"
+    },
+    "network.dragonmux.dragonmux": {
+      "category": "theme_dark",
+      "description_zh": "專為 KiCad 9+ 打造的柔和沉穩深色配色主題（由 dragonmux 設計）。"
+    },
+    "com.github.2231puppy.kicad-vampire": {
+      "category": "theme_dark",
+      "description_zh": "Vampire 吸血鬼暗紫粉紅深色主題：衍生自 Dracula（德古拉）配色並加入 PCM 安裝支援。"
+    },
+    "codes.thea.witchhazel": {
+      "category": "theme_dark",
+      "description_zh": "Witch Hazel 夢幻暗紫羅蘭深色主題（由 @theacodes 設計）。"
+    },
+    "com.github.pointhi.kicad-color-schemes.eagle-dark": {
+      "category": "theme_dark",
+      "description_zh": "致敬經典 Autodesk EAGLE CAD 深色佈局視覺習慣的配色主題（目前官方庫內無活躍發佈版本）。"
+    },
+    "com.github.pointhi.kicad-color-schemes.wlight": {
+      "category": "theme_light",
+      "description_zh": "靈感源自 Altium Designer 經典淺色原理圖風格的明亮主題（由 wykys 設計）。"
+    },
+    "com.github.pointhi.kicad-color-schemes.solarized-light": {
+      "category": "theme_light",
+      "description_zh": "經典 Solarized Light 暖白護眼淺色主題（基於 Ethan Schoonover 色彩規範）。"
+    },
+    "com.github.hza2002.kicad-gruvbox-light-theme": {
+      "category": "theme_light",
+      "description_zh": "Gruvbox Light 暖米色復古護眼淺色主題，適合明亮環境下繪製原理圖。"
+    },
+    "com.gitlab.antto.kicad-themes.hartia": {
+      "category": "theme_light",
+      "description_zh": "紙筆手繪墨水風格原理圖主題（Hartia）：深墨色元件符號、藍墨水走線與數值、紅墨水網路標籤與鮮黃色選取高亮，搭配線條格點宛如工程紙手稿。"
+    },
+    "com.github.tormyvancool.NuovaElettronica.Theme": {
+      "category": "theme_light",
+      "description_zh": "義大利經典電子雜誌《Nuova Elettronica》復古印刷配色主題（推薦搭配同名符號庫使用）。"
+    },
+    "com.github.pointhi.kicad-color-schemes.black-white": {
+      "category": "theme_light",
+      "description_zh": "黑白高對比列印專用主題：專為黑白雷射列印與技術文件截圖輸出最佳化。"
+    },
+    "com.github.krishnawa.ingot": {
+      "category": "fab_export",
+      "description_zh": "全自動版本化生產發佈工具（Ingot）：一鍵儲存並建立含版號、日期與 Git 版本的完整發佈資料夾，產出 Gerber/鑽孔 ZIP、分組/JLCPCB/互動式 BOM、貼片座標、網表、IPC-2581/ODB++、STEP、3D 渲染、ERC/DRC 報告與附封面／層疊表／鑽孔表的專業原理圖與組裝製造 PDF。"
+    },
+    "com.github.tommyholt.trouting": {
+      "category": "autoroute",
+      "description_zh": "協商擁塞全板自動佈線與元件移位建議工具（Trouting）：在 PCB 編輯器內同時佈通所有網路並自動將 GND 短線與過孔縫合至鋪銅（支援 Ctrl+Z 復原）；當局部過於擁擠無法佈通時，會自動測試並建議應移動或旋轉哪顆元件以解開死結。"
+    },
+    "com.github.Ktitouche.padpour": {
+      "category": "via_copper",
+      "description_zh": "焊盤貼合實心鋪銅產生器（Pad Pour，KiCad 10）：選取多個同網路焊盤後，自動依焊盤外輪廓凸包（Convex Hull）建立不超出焊盤外緣的高優先權實心銅區，填滿焊盤間隙以取代粗走線，特別適合大電流低阻抗連接、散熱焊盤與過孔簇導熱。"
+    },
+    "com.gitlab.egloff-studio.z0-suite": {
+      "category": "sim_sipi_rf",
+      "description_zh": "阻抗控制與高速 SI/PI 全合一工作站（Z0 Suite，KiCad 10，支援 8 國語言介面）：完整整合 Z0 Field Solver 與 Z0 Wavelab，單一視窗讀取板廠層疊、以 2D 場求解器反算單端／差分阻抗線寬並寫入設計規則，同時支援參考平面跨分割、串擾、TDR/眼圖、頻率響應、蒙地卡羅良率、IR 壓降與 PDN 模擬。"
+    },
+    "com.github.nvrooijen.kileidoscope": {
+      "category": "render_art",
+      "description_zh": "【Metadata 新合併・待排程同步至官方庫】KiCad ↔ Blender 即時雙向視覺化與分析橋樑（KiLeidoscope）：在 KiCad 編輯 PCB 時即時自動同步更新 Blender 3D 畫面，並提供剖面檢視、X 光透視、多板機構組裝、軟硬結合板（Rigid-Flex）、鋁基板（IMS）、差分對動態相位分析與 DRC／LLM 審查視覺化。"
+    },
+    "com.gitlab.opsfreetools.board-revision-report": {
+      "category": "ai_toolkits",
+      "description_zh": "PCB 版本差異比對報告產生器（Board Revision Report）：將當前電路板與 Git 歷史紀錄、KiCad 自動備份壓縮檔或任意舊版 .kicad_pcb 進行全面比對，輸出單頁 HTML 報告，清楚列出受影響的生產檔（裸板／鋼網／BOM／貼片檔）及所有新增、移除、移動或改名之元件與網路焊盤變更。"
+    }
+  }
+}

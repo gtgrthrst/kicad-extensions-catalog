@@ -2,35 +2,35 @@
 
 > **Languages & Guides**: [繁體中文完整指南 (`KiCad_官方套件完整中文說明文件.md`)](KiCad_官方套件完整中文說明文件.md) | [繁體中文目錄 (`README.zh-TW.md`)](README.zh-TW.md) | English (this page) | [Bilingual Overview (`README.md`)](README.md) | [JSON](data/packages.json) | [CSV](data/packages.csv)
 
-Complete catalog aggregated from the official KiCad PCM [`metadata`](https://gitlab.com/kicad/addons/metadata/-/tree/main/packages) and [`repository`](https://gitlab.com/kicad/addons/repository). Snapshot timestamp: **2026-12-22 11:02:01 UTC** — **170** packages in total (with **158** official icons):
+Complete catalog aggregated from the official KiCad PCM [`metadata`](https://gitlab.com/kicad/addons/metadata/-/tree/main/packages) and [`repository`](https://gitlab.com/kicad/addons/repository). Snapshot timestamp: **2026-12-28 11:02:07 UTC** — **176** packages in total (with **164** official icons):
 
-- **Plugins**: 131 (**34** supporting the modern KiCad 9/10 `IPC` API; **36** targeting KiCad 10.0+)
+- **Plugins**: 137 (**39** supporting the modern KiCad 9/10 `IPC` API; **39** targeting KiCad 10.0+)
 - **Libraries**: 19
 - **Color Themes**: 20
 
 ## Licensing
 
-- **Catalog text and data files** in this repository (`README*.md`, `KiCad_官方套件完整中文說明文件.md`, `data/packages.json`, `data/packages.csv`, `scripts/fetch_pcm.py`) are shared under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — free to quote, reproduce, adapt and use commercially with attribution (a link back to this repository is appreciated). Full legal text: [`LICENSE.md`](LICENSE.md).
+- **Catalog text and data files** in this repository (`README*.md`, `KiCad_官方套件完整中文說明文件.md`, `data/*.json`, `data/packages.csv`, `scripts/*.py`) are shared under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — free to quote, reproduce, adapt and use commercially with attribution (a link back to this repository is appreciated). Full legal text: [`LICENSE.md`](LICENSE.md).
 - **The listed KiCad packages themselves are not covered by this license**: all rights remain with their original authors, and you must follow each package's own license (the License column in the tables is a compilation reference only).
-- The 158 images in `icons/` are the upstream packages' official artwork, included here solely to identify each package (nominative use); no rights are claimed. They will be removed on request from the original authors — please contact the maintainer.
+- The 164 images in `icons/` are the upstream packages' official artwork, included here solely to identify each package (nominative use); no rights are claimed. They will be removed on request from the original authors — please contact the maintainer.
 
 ## Category Index
 
 | # | Category (English) | 分類（繁體中文） | Count |
 |---:|---|---|---:|
-| 1 | [PCB Fabrication, Quoting & Production Export](#cat-fab_export) | PCB 打板製造、報價下單與生產檔匯出 | 23 |
+| 1 | [PCB Fabrication, Quoting & Production Export](#cat-fab_export) | PCB 打板製造、報價下單與生產檔匯出 | 24 |
 | 2 | [CNC Milling, Laser Engraving & DIY Prototyping](#cat-cnc_diy) | CNC 雕刻、雷射製板與 DIY 打樣 | 3 |
 | 3 | [BOM, Pick-and-Place, Sourcing & Assembly](#cat-bom_sourcing) | BOM 物料清單、座標檔、零件採購與組裝輔助 | 7 |
 | 4 | [DFM Analysis, DRC Rules & Pre-flight Checks](#cat-dfm_drc) | DFM 可製造性分析、DRC 規則與投板前檢查 | 7 |
-| 5 | [Autorouters, Escape Fanout & Track Editing](#cat-autoroute) | 自動佈線（Autorouter）、扇出（Fanout）與走線編修 | 12 |
-| 6 | [Via Stitching, Shielding Fences & Power Planes](#cat-via_copper) | 過孔縫合（Via Stitching）、屏蔽柵欄與銅箔電源層處理 | 9 |
+| 5 | [Autorouters, Escape Fanout & Track Editing](#cat-autoroute) | 自動佈線（Autorouter）、扇出（Fanout）與走線編修 | 13 |
+| 6 | [Via Stitching, Shielding Fences & Power Planes](#cat-via_copper) | 過孔縫合（Via Stitching）、屏蔽柵欄與銅箔電源層處理 | 10 |
 | 7 | [Component Placement, Layout Reuse & Arrays](#cat-placement) | 元件擺放、階層式模組複用與陣列佈局 | 13 |
 | 8 | [Keyboards, LED Matrices, Coils, Motors & Meshes](#cat-generators) | 機械鍵盤、LED 陣列、線圈馬達與特殊硬體生成 | 10 |
-| 9 | [SPICE, EM/RF Simulation, Impedance & SI/PI](#cat-sim_sipi_rf) | 電路模擬、訊號／電源完整性（SI/PI）、阻抗與射頻天線 | 12 |
+| 9 | [SPICE, EM/RF Simulation, Impedance & SI/PI](#cat-sim_sipi_rf) | 電路模擬、訊號／電源完整性（SI/PI）、阻抗與射頻天線 | 13 |
 | 10 | [Silkscreen, Labels, Pinouts & Documentation](#cat-silk_docs) | 絲印文字編修、標籤藝術、腳位圖與工程文件匯出 | 14 |
-| 11 | [3D Rendering, Animation & Vector Artwork](#cat-render_art) | 3D 渲染、影像動畫匯出與跨軟體美術協作 | 6 |
+| 11 | [3D Rendering, Animation & Vector Artwork](#cat-render_art) | 3D 渲染、影像動畫匯出與跨軟體美術協作 | 7 |
 | 12 | [EDA Migration, Part Importers & Localization](#cat-import_localize) | 外部 EDA 專案遷移、第三方元件庫匯入與專案本地化 | 7 |
-| 13 | [AI/MCP Copilots, Git & All-in-One Toolkits](#cat-ai_toolkits) | AI 智慧設計助手、版本控制與綜合工具箱 | 8 |
+| 13 | [AI/MCP Copilots, Git & All-in-One Toolkits](#cat-ai_toolkits) | AI 智慧設計助手、版本控制與綜合工具箱 | 9 |
 | 14 | [Libraries: General, Beginner & Vendor Collections](#cat-lib_general) | 元件庫：通用精選、創客入門與供應商元件庫 | 6 |
 | 15 | [Libraries: Audio, Keyboards, Modules & Edge USB-C](#cat-lib_domain) | 元件庫：特定應用領域硬體庫（音訊、鍵盤滑鼠、模組與板邊 USB-C） | 6 |
 | 16 | [Libraries: International Standards & Classic Magazines](#cat-lib_standards) | 元件庫：國際標準、SPICE 模擬與經典電子雜誌風格符號庫 | 4 |
@@ -41,7 +41,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 ---
 
 <a id="cat-fab_export"></a>
-## PCB Fabrication, Quoting & Production Export (23)
+## PCB Fabrication, Quoting & Production Export (24)
 *PCB 打板製造、報價下單與生產檔匯出*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
@@ -69,6 +69,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![NextPCB JP Kicad用プラグイン](icons/com.gitlab.nextpcbofficial.NextPCB-JP-Plug-in-for-Kicad.png) | **[NextPCB JP Kicad用プラグイン](https://gitlab.com/nextpcbofficial/NextPCB-JP-Plug-in-for-Kicad)**<br>`com.gitlab.nextpcbofficial.NextPCB-JP-Plug-in-for-Kicad` | `N/A` | — | — | MIT | jp.nextpcb.com | ワンクリックでファイルをNextPCBに送信し、製造を開始します。 |
 | ![PCBGOGO Plug-in for KiCad](icons/com.github.pcbgogo.PCBGOGO-Plug-in-for-Kicad.png) | **[PCBGOGO Plug-in for KiCad](https://github.com/pcbgogodev/PCBGOGO-Plug-in-for-Kicad)**<br>`com.github.pcbgogo.PCBGOGO-Plug-in-for-Kicad` | `N/A` | — | — | MIT | PCBGOGO.com | Start prototype and assembly by sending files to PCBGOGO with just one click. |
 | ![KiCad用PCBGOGOプラグイ](icons/com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad.png) | **[KiCad用PCBGOGOプラグイ](https://github.com/pcbgogodev/PCBGOGO-JP-Plug-in-for-Kicad)**<br>`com.github.pcbgogo.PCBGOGO-JP-Plug-in-for-Kicad` | `N/A` | — | — | MIT | PCBGOGO.jp | PCBGOGOを送信して、基板製造と部品実装サービスを利用しましょう。 |
+| ![Ingot](icons/com.github.krishnawa.ingot.png) | **[Ingot](https://github.com/Krishnawa/FORGE/tree/main/ingot)**<br>`com.github.krishnawa.ingot` | `1.4.0` | 9.0+ | `IPC` | MIT | Krishnawa | One click production release: fab, assembly and documentation outputs. |
 
 <a id="cat-cnc_diy"></a>
 ## CNC Milling, Laser Engraving & DIY Prototyping (3)
@@ -76,7 +77,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
-| ![DPS Engraver](icons/com.github.volodask.dps-engraver.png) | **[DPS Engraver](https://github.com/VolodaSk/dps-engraver)**<br>`com.github.volodask.dps-engraver` | `1.73` | 9.0+ | SWIG | GPL-3.0 | Vladimír Zibura | Make PCBs with a diode laser (GRBL) or CNC engraver (FluidNC) straight from KiCad |
+| ![DPS Engraver](icons/com.github.volodask.dps-engraver.png) | **[DPS Engraver](https://github.com/VolodaSk/dps-engraver)**<br>`com.github.volodask.dps-engraver` | `1.85` | 9.0+ | SWIG | GPL-3.0 | Vladimír Zibura | Make PCBs with a diode laser (GRBL) or CNC engraver (FluidNC) straight from KiCad |
 | — | **[Kicad2Gcode](https://github.com/andresarmento/kicad2gcode)**<br>`com.github.andresarmento.kicad2gcode` | `1.0.0` | 6.0+ | SWIG | MIT | André Sarmento | Generate GRBL 1.1 G-code for board cutting and drilling directly from the PCB editor. |
 | ![Set Hole Diameter](icons/com.github.seigedigital.setholediameterpluginforkicad.png) | **[Set Hole Diameter](https://github.com/seigedigital/setholediameterpluginforkicad)**<br>`com.github.seigedigital.setholediameterpluginforkicad` | `1.0.3` | 8.0+ | SWIG | GPL | Leander Seige (seige.digital GbR) | Sets the hole diameter of all pads in the PCB to a specified value. |
 
@@ -87,7 +88,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
 | ![Interactive Html Bom](icons/org.openscopeproject.InteractiveHtmlBom.png) | **[Interactive Html Bom](https://openscopeproject.org/InteractiveHtmlBomDemo/)**<br>`org.openscopeproject.InteractiveHtmlBom` | `2.13.0` | 6.0+ | SWIG | MIT | qu1ck | Generate interactive html BOM to assist with manual pcb assembly |
-| ![PCB Assembly Guide](icons/com.github.vpkrishnakumar.pcb-assembly-guide.png) | **[PCB Assembly Guide](https://github.com/vpkrishnakumar/pcb-assembly-guide)**<br>`com.github.vpkrishnakumar.pcb-assembly-guide` | `1.0.0` | 8.0+ | SWIG | MIT | vpkrishnakumar | Step-by-step hand-assembly guide for your board, as one web page with a 3D view. |
+| ![PCB Assembly Guide](icons/com.github.vpkrishnakumar.pcb-assembly-guide.png) | **[PCB Assembly Guide](https://github.com/vpkrishnakumar/pcb-assembly-guide)**<br>`com.github.vpkrishnakumar.pcb-assembly-guide` | `1.1.0` | 8.0+ | SWIG | MIT | vpkrishnakumar | Step-by-step hand-assembly guide for your board, as one web page with a 3D view. |
 | ![KiVar](icons/de.markh.kivar.png) | **[KiVar](https://github.com/markh-de/KiVar/blob/main/README.md)**<br>`de.markh.kivar` | `0.5.6` | 8.0+ | SWIG | MIT | Mark Hämmerling | Multi-Scope PCB Assembly Variants |
 | ![Component Position Exporter](icons/vn.thanhduongvs.component-position.png) | **[Component Position Exporter](https://github.com/thanhduongvs/kicad-component-position)**<br>`vn.thanhduongvs.component-position` | `1.0.1` | 10.0+ | `IPC` | MIT | Thanh Duong | Generates a Component Position CSV file |
 | ![Component Search](icons/com.github.Huaqiu-Electronics.kicad-hqsearch-plugin.png) | **[Component Search](https://github.com/Huaqiu-Electronics/kicad-hqsearch-plugin.git)**<br>`com.github.Huaqiu-Electronics.kicad-hqsearch-plugin` | `1.0.3` | 8.0+ | SWIG | MIT | Huaqiu | One-click search for electronic components |
@@ -101,7 +102,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
 | ![HQ DFM](icons/com.github.Huaqiu-Electronics.kicad-hqdfm-plugin.png) | **[HQ DFM](https://github.com/Huaqiu-Electronics/kicad-hqdfm-plugin.git)**<br>`com.github.Huaqiu-Electronics.kicad-hqdfm-plugin` | `3.0.0` | 9.0+ | SWIG | MIT | Huaqiu | HQDFM achieve one-click analysis of potential PCB design hazards. |
-| ![Impedora Board check](icons/com.impedora.board-check.png) | **[Impedora Board check](https://impedora.com/board-check/)**<br>`com.impedora.board-check` | `1.4.0` | 7.0+ | SWIG | GPL-3.0 | Impedora | Check impedance, return paths, via stubs and first-board mistakes, inside KiCad |
+| ![Impedora Board check](icons/com.impedora.board-check.png) | **[Impedora Board check](https://impedora.com/board-check/)**<br>`com.impedora.board-check` | `1.4.2` | 7.0+ | SWIG | GPL-3.0 | Impedora | Check impedance, return paths, via stubs and first-board mistakes, inside KiCad |
 | ![KiCad Preflight](icons/com.github.RakTikoo.kicad-preflight.png) | **[KiCad Preflight](https://github.com/RakTikoo/kicad-preflight)**<br>`com.github.RakTikoo.kicad-preflight` | `0.7.2` | 7.0+ | SWIG | MIT | RakTikoo | Pre-fab checker: schematic/PCB agreement, BOM sanity and part risk before you order. |
 | ![prefab-gate](icons/com.github.danielboston38.prefab-gate.png) | **[prefab-gate](https://github.com/danielboston38/prefab-gate)**<br>`com.github.danielboston38.prefab-gate` | `0.2.0` | 8.0+ | SWIG | MIT | Mark Dymek | Checks your design and refuses to ship a fab package with errors it already knows about. |
 | ![VelaTrace](icons/com.github.f-blaze.velatrace.png) | **[VelaTrace](https://github.com/F-Blaze/VelaTrace)**<br>`com.github.f-blaze.velatrace` | `0.2.0` | 10.0+ | `IPC` | MIT | F-Blaze | Checks your KiCad 10 board for small mistakes before you order it, like LEDs with no resistor or mismatched part numbers. Free; the check runs offline. |
@@ -109,7 +110,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![KiCAD Testpoints](icons/com.github.TheJigsApp.kicadtestpoints-pcm.png) | **[KiCAD Testpoints](https://github.com/TheJigsApp/kicad-testpoints-pcm)**<br>`com.github.TheJigsApp.kicadtestpoints-pcm` | `0.1.11` | 8.0+ | SWIG | LGPL-3.0 | The JigsApp | Generate testpoint reports |
 
 <a id="cat-autoroute"></a>
-## Autorouters, Escape Fanout & Track Editing (12)
+## Autorouters, Escape Fanout & Track Editing (13)
 *自動佈線（Autorouter）、扇出（Fanout）與走線編修*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
@@ -126,9 +127,10 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![SwapStubs](icons/com.github.MitjaNemec.SwapStubs.png) | **[SwapStubs](https://github.com/MitjaNemec/SwapStubs)**<br>`com.github.MitjaNemec.SwapStubs` | `1.0.8` | 8.0+ | SWIG | GPL-2.0 | Mitja Nemec | Swap stubs |
 | ![Oktizer Action Plugin](icons/com.gitlab.mgyger.oktizer.png) | **[Oktizer Action Plugin](https://gitlab.com/mgyger/kicad-addons)**<br>`com.gitlab.mgyger.oktizer` | `0.7.0` | 5.1+ | SWIG | CC0-1.0 | mgyger | Plugin to modify boards to have octagonal looking pads and vias. |
 | — | **[Delisted] Length Matching**<br>`vn.onekiwi.length-matching` | `N/A` | — | — | MIT | — | Track Length Calculator |
+| ![Trouting](icons/com.github.tommyholt.trouting.png) | **[Trouting](https://github.com/TommyHolt/trouting)**<br>`com.github.tommyholt.trouting` | `0.5.3` | 9.0+ | SWIG | MIT | Tommy Holt | Autorouter: routes every net at once and suggests parts to move when a board won't route. |
 
 <a id="cat-via_copper"></a>
-## Via Stitching, Shielding Fences & Power Planes (9)
+## Via Stitching, Shielding Fences & Power Planes (10)
 *過孔縫合（Via Stitching）、屏蔽柵欄與銅箔電源層處理*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
@@ -138,10 +140,11 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![Z2 Via Colino](icons/com.github.z2labs.z2viacolino.png) | **[Z2 Via Colino](https://github.com/z2labs/z2-via-colino)**<br>`com.github.z2labs.z2viacolino` | `0.4.0` | 10.0+ | SWIG | MIT | Z2Labs | DRC-first adaptive via stitching: grid plus gap-only refinement, power-plane protection, drafts to approve before placing. |
 | ![ViaStitcher](icons/com.github.weirdgyn.viastitcher.png) | **[ViaStitcher](https://github.com/weirdgyn/viastitcher)**<br>`com.github.weirdgyn.viastitcher` | `0.3.1` | 6.0+ | SWIG | MIT | Michele Santucci | Fill a selected copper zone with a configurable pattern of stitching vias. |
 | ![Via Patterns](icons/com.github.adamws.kicad-via-patterns.png) | **[Via Patterns](https://github.com/adamws/kicad-via-patterns/issues)**<br>`com.github.adamws.kicad-via-patterns` | `0.5` | 9.0+ | `IPC` / SWIG | MIT | adamws | Add vias using various patterns |
-| ![ViaFence](icons/com.github.ozzysv.viafence.png) | **[ViaFence](https://github.com/ozzysv/ViaFence)**<br>`com.github.ozzysv.viafence` | `1.1.0` | 9.0+ | SWIG | GPL-3.0 | Sergiy Ozymok | Place via fence along selected tracks for EMI shielding |
+| ![ViaFence](icons/com.github.ozzysv.viafence.png) | **[ViaFence](https://github.com/ozzysv/ViaFence)**<br>`com.github.ozzysv.viafence` | `2.2.6` | 10.0+ | `IPC` / SWIG | GPL-3.0 | Sergiy Ozymok | Create via fences around copper, along PCB edges and custom graphic contours |
 | ![kicad-splitplane](icons/ch.ethz.atuzlak.splitplane.png) | **[kicad-splitplane](https://github.com/atuzlak/kicad-splitplane/issues)**<br>`ch.ethz.atuzlak.splitplane` | `0.12.0` | 9.0+ | `IPC` | MIT | Aleksandar Tuzlak | Split a power layer into one continuous zone per net |
 | ![Copper Filler](icons/com.github.kicadlab.CopperFiller.png) | **[Copper Filler](https://github.com/kicadlab/CopperFiller/issues)**<br>`com.github.kicadlab.CopperFiller` | `1.2.0` | 9.0+ | SWIG | MIT | kicadlab | Fill empty spaces with copper pattern on active layer |
 | ![Thermal Relief Via](icons/com.github.JohnHryb.ThermalReliefVia.png) | **[Thermal Relief Via](https://github.com/Hrybmo/ThermalReliefVia)**<br>`com.github.JohnHryb.ThermalReliefVia` | `0.1.3` | 7.0+ | SWIG | GPL-2.0 | John Hryb | Replaces selected via(s) with identical footprint to make thermal relief for soldering. |
+| ![Pad Pour](icons/com.github.Ktitouche.padpour.png) | **[Pad Pour](https://github.com/Ktitouche/pad-pour/issues)**<br>`com.github.Ktitouche.padpour` | `1.0.0` | 10.0+ | SWIG | MIT | Ktitouche | Copper zone whose outline fits the selected pads |
 
 <a id="cat-placement"></a>
 ## Component Placement, Layout Reuse & Arrays (13)
@@ -160,7 +163,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![Place By Sch](icons/com.github.sagarHackeD.PlaceBySchKiCad.png) | **[Place By Sch](https://github.com/sagarHackeD/Place_By_Sch_KiCad)**<br>`com.github.sagarHackeD.PlaceBySchKiCad` | `2.2.0` | 6.0+ | SWIG | GPL-3.0 | Sagar Naik | Plugin to place footprints in PCB from schematic positions. |
 | ![Parts Placer](icons/com.github.TheJigsApp.kicad-parts-placer-pcm.png) | **[Parts Placer](https://github.com/TheJigsApp/kicad-parts-placer-pcm)**<br>`com.github.TheJigsApp.kicad-parts-placer-pcm` | `0.1.14` | 8.0+ | SWIG | LGPL-2.1 | The JigsApp | Declaratively place components using a spreadsheet |
 | ![PosOrient](icons/com.github.jacmie.PosOrient.png) | **[PosOrient](https://github.com/jacmie/PosOrient)**<br>`com.github.jacmie.PosOrient` | `2.0.0` | 8.0+ | SWIG | GPL-3.0 | jacmie | Positioning & Orientation of footprints in the PCB Editor |
-| ![Snap To Grid](icons/com.github.sagarHackeD.SnapToGridKiCAD.png) | **[Snap To Grid](https://github.com/sagarHackeD/Snap_To_Grid_KiCAD)**<br>`com.github.sagarHackeD.SnapToGridKiCAD` | `3.1.0` | 6.0+ | SWIG | GPL-3.0 | Sagar Naik | Snap all selected footprints to the nearest grid point |
+| ![Snap To Grid](icons/com.github.sagarHackeD.SnapToGridKiCAD.png) | **[Snap To Grid](https://github.com/sagarHackeD/Snap_To_Grid_KiCAD)**<br>`com.github.sagarHackeD.SnapToGridKiCAD` | `3.2.0` | 6.0+ | SWIG | GPL-3.0 | Sagar Naik | Snap all selected footprints to the nearest grid point |
 | ![Transform It](icons/org.openscopeproject.TransformIt.png) | **[Transform It](https://forum.kicad.info/t/transformit-plugin-batch-scale-mirror-rotate-all-the-things/40336)**<br>`org.openscopeproject.TransformIt` | `1.2` | 7.0+ | SWIG | MIT | qu1ck | Batch resize, scale, mirror graphics, tracks, zones, footprints and other items in the PCB editor. |
 
 <a id="cat-generators"></a>
@@ -177,18 +180,18 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | — | **[KiCAD Coil Generator](https://github.com/SK-Electronics-Consulting/kicad-coil-generators)**<br>`com.github.SK-Electronics-Consulting.kicad-coil-generators` | `1.2.0` | 8.0+ | SWIG | GPL-3.0 | SK Electronics Consulting | Gereates various types of PCB trace inductors |
 | ![kimotor](icons/com.github.cooked.kimotor.png) | **[kimotor](https://github.com/cooked/kimotor)**<br>`com.github.cooked.kimotor` | `0.1.2` | 6.0+ | SWIG | GPL-2.0 | Stefano Cottafavi | PCB motor parametric design and layout |
 | ![KiMesh](icons/de.jaseg.kimesh.plugin.png) | **[KiMesh](https://jaseg.de/projects/kimesh)**<br>`de.jaseg.kimesh.plugin` | `1.1.0` | 7.99+ | SWIG | GPL-3.0 | jaseg | A security mesh generator for KiCad |
-| ![Dial Scale FrontPanel Footprint Wizard](icons/com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard.png) | **[Dial Scale FrontPanel Footprint Wizard](https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard)**<br>`com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard` | `0.2.0` | 8.00+ | SWIG | GPL-3.0 | BatNoize | Customized dial scale frontpanel footprints. |
+| ![Dial Scale FrontPanel Footprint Wizard](icons/com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard.png) | **[Dial Scale FrontPanel Footprint Wizard](https://github.com/BatNoize/Dial-Scale-FrontPanel-Footprint-Wizard)**<br>`com.github.BatNoize.Dial-Scale-FrontPanel-Footprint-Wizard` | `0.3.0` | 8.00+ | SWIG | GPL-3.0 | BatNoize | Customized dial scale frontpanel footprints. |
 | ![Space-Filling_Curve](icons/com.github.HaydenHu.Space-Filling-Curve.png) | **[Space-Filling_Curve](https://github.com/HaydenHu/Space-Filling-Curve)**<br>`com.github.HaydenHu.Space-Filling-Curve` | `1.0` | 8.0+ | SWIG | GPL-3.0 | Hayden Hu | Generate space-filled curves, square, circle, and rectangular outer contours. |
 
 <a id="cat-sim_sipi_rf"></a>
-## SPICE, EM/RF Simulation, Impedance & SI/PI (12)
+## SPICE, EM/RF Simulation, Impedance & SI/PI (13)
 *電路模擬、訊號／電源完整性（SI/PI）、阻抗與射頻天線*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
 | ![Xyce Simulation Plugin for KiCad](icons/com.github.spice-projects.kicad-xyce-plugin.png) | **[Xyce Simulation Plugin for KiCad](https://github.com/spice-projects/xyce-studio)**<br>`com.github.spice-projects.kicad-xyce-plugin` | `1.4.3` | 10.0+ | SWIG | Apache-2.0 | SPICE Projects | Xyce Simulation Plugin for KiCad |
-| — | **[Z0 Field Solver](https://gitlab.com/egloff-studio/z0-field-solver)**<br>`com.gitlab.egloff-studio.z0-field-solver` | `0.3.0` | 10.0+ | `IPC` | GPL-3.0 | Egloff Studio | Local 2D field solver: read the stackup, solve track width and gap for a target impedance (single-ended and differential), write net classes and design rules, check routed tracks. UI: English, Deutsch, 中文. |
-| — | **[Z0 Wavelab](https://gitlab.com/egloff-studio/z0-wavelab)**<br>`com.gitlab.egloff-studio.z0-wavelab` | `0.4.0` | 10.0+ | `IPC` | GPL-3.0 | Egloff Studio | Simulations for routed boards: net check, TDR wave animation, Monte Carlo yield, plane slot 2D. UI: English, Deutsch, 中文. |
+| — | **[Z0 Field Solver](https://gitlab.com/egloff-studio/z0-field-solver)**<br>`com.gitlab.egloff-studio.z0-field-solver` | `0.3.0` | 10.0+ | `IPC` | GPL-3.0 | Egloff Studio | Deprecated: superseded by Z0 Suite (https://gitlab.com/egloff-studio/z0-suite), which combines the field solver and the board analysis in one plugin. Local 2D field solver: track width and gap for a target impedance, net classes, design rules, routed-track check. UI: English, Deutsch, 中文. |
+| — | **[Z0 Wavelab](https://gitlab.com/egloff-studio/z0-wavelab)**<br>`com.gitlab.egloff-studio.z0-wavelab` | `0.4.0` | 10.0+ | `IPC` | GPL-3.0 | Egloff Studio | Deprecated: superseded by Z0 Suite (https://gitlab.com/egloff-studio/z0-suite), which combines the field solver and the board analysis in one plugin. Simulations for routed boards: net check, TDR wave animation, Monte Carlo yield, plane slot 2D. UI: English, Deutsch, 中文. |
 | ![KiPI](icons/com.github.drewsum.kipi.png) | **[KiPI](https://github.com/drewsum/KiPI/issues)**<br>`com.github.drewsum.kipi` | `1.0.2` | 9.0.3+ | `IPC` | GPL-3.0 | Drew Maatman | Power Integrity Simulator: DC drop, AC PDN impedance over frequency, and PSU coupled noise, with 3D visualization of the board's real copper. |
 | ![kisi – SI/PI checks](icons/com.github.riehlies.kisi.png) | **[kisi – SI/PI checks](https://github.com/riehlies/kisi)**<br>`com.github.riehlies.kisi` | `0.3.1` | 10.0+ | `IPC` | GPL-3.0 | David Riehl | Signal and power integrity checks: opens the board in kisi's viewer in the browser. |
 | ![PCB Heatmap](icons/com.github.mey-26.pcb-heatmap.png) | **[PCB Heatmap](https://github.com/MEY-26/pcb-heatmap)**<br>`com.github.mey-26.pcb-heatmap` | `0.4.0` | 10.0+ | SWIG | MIT | Mehmet Emin Yaman | Interactive multilayer DC current, voltage-drop and estimated board-temperature maps. Local KiCad 10 analysis. |
@@ -198,6 +201,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![KiPEX: Parasitic Extraction](icons/com.github.tobiglaser.KiPEX.png) | **[KiPEX: Parasitic Extraction](https://github.com/tobiglaser/KiPEX)**<br>`com.github.tobiglaser.KiPEX` | `0.2.2` | 9.0.0+ | `IPC` | GPL-3.0 | Tobias Glaser | FastHenry Interface for RL-Extraction |
 | ![Parasitics](icons/com.github.Steffen-W.KiCad-Parasitics.png) | **[Parasitics](https://github.com/Steffen-W/KiCad-Parasitics)**<br>`com.github.Steffen-W.KiCad-Parasitics` | `2026.10.12` | 9.0+ | `IPC` / SWIG | GPL-3.0 | Steffen Wittemeier | Plugin to analyze the wires in the PCB editor. |
 | ![RF-Tools](icons/com.github.easyw.kicad-rf-tools.png) | **[RF-Tools](https://github.com/easyw/RF-tools-KiCAD)**<br>`com.github.easyw.kicad-rf-tools` | `1.3.2` | 8.0+ | SWIG | GPL-2.0 | easyw | A suite of kicad pcbnew RF Tools |
+| ![Z0 Suite](icons/com.gitlab.egloff-studio.z0-suite.png) | **[Z0 Suite](https://gitlab.com/egloff-studio/z0-suite)**<br>`com.gitlab.egloff-studio.z0-suite` | `0.99.4` | 10.0+ | `IPC` | GPL-3.0 | Egloff Studio | Controlled impedance for KiCad 10 in one window: stackup, target impedance, 2D field solver, track width and diff-pair rules, plus DRC, crosstalk, TDR, eye, plane and PDN checks. 8 UI languages. |
 
 <a id="cat-silk_docs"></a>
 ## Silkscreen, Labels, Pinouts & Documentation (14)
@@ -205,7 +209,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
-| ![Auto Silkscreen](icons/com.github.miniprojectdiy.kicad-auto-silkscreen.png) | **[Auto Silkscreen](https://github.com/MiniProjectDIY/kicad-auto-silkscreen)**<br>`com.github.miniprojectdiy.kicad-auto-silkscreen` | `0.19.0` | 10.0+ | `IPC` | MIT | MiniProjectDIY | Auto-place silkscreen reference designators around courtyards (IPC API) |
+| ![Auto Silkscreen](icons/com.github.miniprojectdiy.kicad-auto-silkscreen.png) | **[Auto Silkscreen](https://github.com/MiniProjectDIY/kicad-auto-silkscreen)**<br>`com.github.miniprojectdiy.kicad-auto-silkscreen` | `0.19.1` | 10.0+ | `IPC` | MIT | MiniProjectDIY | Auto-place silkscreen reference designators around courtyards (IPC API) |
 | ![Silk Reference Tools](icons/com.github.sijah.center-silk-ref.png) | **[Silk Reference Tools](https://github.com/sijah/kicad-silk-ref-center)**<br>`com.github.sijah.center-silk-ref` | `2.1.0` | 9.0+ | `IPC` / SWIG | MIT | Sijah AK | Centers or places, hides/shows, and resizes footprint silkscreen reference designators — one dialog, one undo step. KiCad 9 & 10 (IPC API). |
 | ![Footprint Text Tools](icons/com.github.ozzysv.footprinttexttools.png) | **[Footprint Text Tools](https://github.com/ozzysv/Footprint-Text-Tools)**<br>`com.github.ozzysv.footprinttexttools` | `1.0` | 10.0+ | `IPC` | GPL-3.0 | Sergiy Ozymok | Edit footprint text layers, sizes, positions and field visibility. |
 | ![TextPostionSize](icons/com.github.HaydenHu.kicad-text-postion-size.png) | **[TextPostionSize](https://github.com/HaydenHu/kicad-text-postion-size)**<br>`com.github.HaydenHu.kicad-text-postion-size` | `1.0` | 8.0+ | SWIG | GPL-3.0 | Hayden Hu | Set properties such as text size and position in batches. |
@@ -221,7 +225,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | — | **[Breadboard Builder](https://github.com/kerstensrobin/kicad-breadboard)**<br>`com.github.kerstensrobin.kicad-breadboard` | `1.2.21` | 9.0+ | SWIG | GPL-3.0 | Robin Kerstens | Place schematic components on a virtual breadboard and validate wiring against the KiCad netlist. |
 
 <a id="cat-render_art"></a>
-## 3D Rendering, Animation & Vector Artwork (6)
+## 3D Rendering, Animation & Vector Artwork (7)
 *3D 渲染、影像動畫匯出與跨軟體美術協作*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
@@ -232,6 +236,7 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![PNG Export](icons/com.github.tobiglaser.KiPNG.png) | **[PNG Export](https://github.com/tobiglaser/KiPNG)**<br>`com.github.tobiglaser.KiPNG` | `1.1.0` | 9.0.0+ | `IPC` | GPL-3.0 | Tobias Glaser | PNG export right from pcbnew with variable viewport and DPI. |
 | ![Stretch](icons/com.github.jarrettr.stretch.png) | **[Stretch](https://github.com/JarrettR/Stretch)**<br>`com.github.jarrettr.stretch` | `1.3` | 8.0+ | SWIG | GPL-3.0 | Jarrett Rainier | KiCad to SVG and then back again |
 | ![PCB to Fritzing Part](icons/com.github.SteveMayze.pcb2fritzing.png) | **[PCB to Fritzing Part](https://github.com/SteveMayze/KiCad2Fritzing)**<br>`com.github.SteveMayze.pcb2fritzing` | `0.4.2` | 10.0+ | `IPC` | MIT | Steve Mayze | Export KiCad PCB layouts to Fritzing part assets. |
+| ![KiLeidoscope](icons/com.github.nvrooijen.kileidoscope.png) | **[KiLeidoscope](https://github.com/nvrooijen/KiLeidoscope)**<br>`com.github.nvrooijen.kileidoscope` | `1.0.3` | 10.0+ | `IPC` | GPL-3.0 | nvrooijen | A real-time bridge automatically updates your board in Blender while you make edits in KiCad. |
 
 <a id="cat-import_localize"></a>
 ## EDA Migration, Part Importers & Localization (7)
@@ -243,24 +248,25 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 | ![Library Importer](icons/com.github.mey-26.library-importer.png) | **[Library Importer](https://github.com/MEY-26/kicad-library-importer)**<br>`com.github.mey-26.library-importer` | `0.1.5` | 10.0+ | SWIG | MIT | Mehmet Emin Yaman | Import downloaded KiCad symbols, footprints and 3D models into user libraries. Offline preview and import plan. |
 | ![Eagle Exhumer](icons/com.github.z2labs.eagle-exhumer.png) | **[Eagle Exhumer](https://github.com/z2labs/eagle-exhumer)**<br>`com.github.z2labs.eagle-exhumer` | `0.9.21` | 10.0+ | SWIG | GPL-3.0 | Z2Labs | One-click Eagle (.sch/.brd) to KiCad 10 import with KiCad's own importer, automatic repair and strict QC against the Eagle source and Gerbers. |
 | — | **[Protel 99SE to KiCad](https://github.com/JMRibault-Perso/Protel-to-KiCad)**<br>`com.github.jmribault-perso.protel-to-kicad` | `0.3.0` | 10.0+ | SWIG | MIT | JMRibault-Perso | Migrate Protel 99SE DDB projects, schematics, symbol libraries, PCBs, and embedded footprints to KiCad. |
-| ![Localize Dependencies](icons/com.github.jOaSbA.localize-dependencies.png) | **[Localize Dependencies](https://github.com/jOaSbA/localize-dependencies/issues)**<br>`com.github.jOaSbA.localize-dependencies` | `1.0.3` | 10.0+ | `IPC` | GPL-3.0 | jOaSbA | Copy a project's external symbols, footprints and 3D models into local libraries so it opens on any machine. IPC-based (KiCad 10+) and reversible. |
+| ![Localize Dependencies](icons/com.github.jOaSbA.localize-dependencies.png) | **[Localize Dependencies](https://github.com/jOaSbA/localize-dependencies/issues)**<br>`com.github.jOaSbA.localize-dependencies` | `1.1.0` | 9.0+ | `IPC` | GPL-3.0 | jOaSbA | Copy a project's external symbols, footprints and 3D models into local libraries so it opens on any machine. IPC-based (KiCad 9+) and reversible. |
 | ![Bakery](icons/com.github.adrianwest.bakery.png) | **[Bakery](https://github.com/AdrianWest/Bakery)**<br>`com.github.adrianwest.bakery` | `2.2.0` | 10.0+ | SWIG | GPL-3.0 | Adrian West | Localize KiCad symbols, footprints, and 3D models to project libraries |
 | ![Archive 3D Models](icons/com.github.MitjaNemec.Archive3DModels.png) | **[Archive 3D Models](https://github.com/MitjaNemec/Archive3DModels)**<br>`com.github.MitjaNemec.Archive3DModels` | `1.0.15` | 6.0+ | SWIG | GPL-2.0 | Mitja Nemec | copies 3D models to the project local subfolder |
 
 <a id="cat-ai_toolkits"></a>
-## AI/MCP Copilots, Git & All-in-One Toolkits (8)
+## AI/MCP Copilots, Git & All-in-One Toolkits (9)
 *AI 智慧設計助手、版本控制與綜合工具箱*
 
 | Icon | Name | Version | KiCad | API | License | Author | Description |
 |:---:|---|---|---|---|---|---|---|
-| ![Copperpour](icons/com.github.copperpour.copperpour.png) | **[Copperpour](https://github.com/Copperpour/Copperpour)**<br>`com.github.copperpour.copperpour` | `0.21.13` | 10.0+ | `IPC` | open-source | Copperpour | AI-assisted schematic and PCB design via the Model Context Protocol: Claude and other AI assistants edit, route, review and export KiCad designs. |
+| ![Copperpour](icons/com.github.copperpour.copperpour.png) | **[Copperpour](https://github.com/Copperpour/Copperpour)**<br>`com.github.copperpour.copperpour` | `0.22.3` | 10.0+ | `IPC` | open-source | Copperpour | AI-assisted schematic and PCB design via the Model Context Protocol: Claude and other AI assistants edit, route, review and export KiCad designs. |
 | ![KiCad Pilot (AI Chat)](icons/com.github.ssbullock.kicad-pilot.png) | **[KiCad Pilot (AI Chat)](https://github.com/Ssbullock/kicad-pilot)**<br>`com.github.ssbullock.kicad-pilot` | `0.2.0` | 9.0+ | SWIG | MIT | Simon Bullock | Docked AI Chat & 100-tool engineering copilot inside KiCad PCB and Schematic editors. |
-| ![PCB Tools](icons/com.jannelectronics.pcb-tools.png) | **[PCB Tools](https://github.com/Jann-Electronics/KicadPCBTools)**<br>`com.jannelectronics.pcb-tools` | `1.0.0` | 10.0+ | `IPC` | MIT | Jann Electronics | Ten tools for the PCB editor in one window: vias, rounding, rotation, impedance, labels and project export. |
+| ![PCB Tools](icons/com.jannelectronics.pcb-tools.png) | **[PCB Tools](https://github.com/Jann-Electronics/KicadPCBTools)**<br>`com.jannelectronics.pcb-tools` | `1.2.0` | 10.0+ | `IPC` | MIT | Jann Electronics | Eleven tools for the PCB editor in one window: vias, differential pairs, rounding, rotation, impedance, silkscreen and project export. |
 | ![TraceForge](icons/com.github.samuelcicuitstudio.traceforge-kicad.png) | **[TraceForge](https://github.com/SamuelCicuitStudio/traceforge-kicad)**<br>`com.github.samuelcicuitstudio.traceforge-kicad` | `0.18.3` | 10.0+ | SWIG | MIT | Samuel Circuit Studio | Signal paths, PCB tools and deterministic manufacturing packages for KiCad 10 |
 | ![HoleFinder](icons/com.github.ozzysv.holefinder.png) | **[HoleFinder](https://github.com/ozzysv/HoleFinder)**<br>`com.github.ozzysv.holefinder` | `1.2` | 10.0+ | `IPC` | GPL-3.0 | Sergiy Ozymok | KiCad 10 IPC plugin for inspecting PCB holes by drill size or net and quickly locating pads and vias. |
 | ![Git plugin](icons/com.github.adamws.kicad-git.png) | **[Git plugin](https://github.com/adamws/kicad-git/issues)**<br>`com.github.adamws.kicad-git` | `0.3` | 7.0+ | SWIG | GPL-3.0 | adamws | KiCad plugin for git |
 | ![pcb-action-tools](icons/com.github.easyw.kicad-action-tools.png) | **[pcb-action-tools](https://github.com/easyw/kicad-action-tools)**<br>`com.github.easyw.kicad-action-tools` | `1.0.7` | 8.0+ | SWIG | GPL-2.0 | easyw | A suite of kicad pcbnew action plugin tools |
 | ![kicad-action-scripts](icons/com.github.jsreynaud.kicad-action-scripts.png) | **[kicad-action-scripts](https://github.com/jsreynaud/kicad-action-scripts)**<br>`com.github.jsreynaud.kicad-action-scripts` | `9.0.7` | 9.0+ | SWIG | GPL-2.0 | jsreynaud | ViaStitching and more tools |
+| ![Board Revision Report](icons/com.gitlab.opsfreetools.board-revision-report.png) | **[Board Revision Report](https://opsfreetools.gitlab.io/board-revision-report/)**<br>`com.gitlab.opsfreetools.board-revision-report` | `1.1.0` | 9.0+ | `IPC` | MIT | opsfreetools | Compare two revisions of a board and list every change. |
 
 <a id="cat-lib_general"></a>
 ## Libraries: General, Beginner & Vendor Collections (6)
