@@ -8,6 +8,12 @@ Complete catalog aggregated from the official KiCad PCM [`metadata`](https://git
 - **Libraries**: 19
 - **Color Themes**: 20
 
+## Licensing
+
+- **Catalog text and data files** in this repository (`README*.md`, `KiCad_官方套件完整中文說明文件.md`, `data/packages.json`, `data/packages.csv`, `scripts/fetch_pcm.py`) are shared under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — free to quote, reproduce, adapt and use commercially with attribution (a link back to this repository is appreciated). Full legal text: [`LICENSE.md`](LICENSE.md).
+- **The listed KiCad packages themselves are not covered by this license**: all rights remain with their original authors, and you must follow each package's own license (the License column in the tables is a compilation reference only).
+- The 158 images in `icons/` are the upstream packages' official artwork, included here solely to identify each package (nominative use); no rights are claimed. They will be removed on request from the original authors — please contact the maintainer.
+
 ## Category Index
 
 | # | Category (English) | 分類（繁體中文） | Count |

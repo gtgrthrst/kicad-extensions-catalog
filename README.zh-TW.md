@@ -8,6 +8,12 @@
 - **元件庫（Libraries）**：19 款
 - **配色主題（Color Themes）**：20 款
 
+## 授權說明
+
+- 本目錄的**彙整文字與資料檔**（`README*.md`、`KiCad_官方套件完整中文說明文件.md`、`data/packages.json`、`data/packages.csv`、`scripts/fetch_pcm.py`）以 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 授權分享：可自由引用、改作與商用，使用時請標示出處（建議附上本儲存庫連結）。授權全文見 [`LICENSE.md`](LICENSE.md)。
+- 各 KiCad 套件本身的程式碼與資源**不在本授權範圍內**，著作權與授權仍屬各原作者；使用前請依各套件自行聲明的授權辦理（總表中的 License 欄僅為彙整參考）。
+- `icons/` 內的 158 張圖示為各上游套件的官方圖案，此處僅作**識別各套件之用途**（nominative use），未主張任何權利；如原作者要求移除，請聯絡維護者，我會配合移除。
+
 ## 目錄索引
 
 | # | 分類（繁體中文） | Category (English) | 數量 |

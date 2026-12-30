@@ -4,7 +4,17 @@
 
 A complete bilingual (Traditional Chinese & English) catalog of all **170** extensions from the official KiCad Plugin and Content Manager (**PCM**) [`metadata`](https://gitlab.com/kicad/addons/metadata/-/tree/main/packages) & [`repository`](https://gitlab.com/kicad/addons/repository) (snapshot: `2026-12-22 11:02:01 UTC`), complete with **158 official package icons**.
 
+## 授權說明 / Licensing
+
+- 本目錄的**彙整文字與資料檔**（`README*.md`、`KiCad_官方套件完整中文說明文件.md`、`data/packages.json`、`data/packages.csv`、`scripts/fetch_pcm.py`）以 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 授權分享：可自由引用、改作與商用，使用時請標示出處（建議附上本儲存庫連結）。授權全文見 [`LICENSE.md`](LICENSE.md)。
+- 各 KiCad 套件本身的程式碼與資源**不在本授權範圍內**，著作權與授權仍屬各原作者；使用前請依各套件自行聲明的授權辦理（總表中的 License 欄僅為彙整參考）。
+- `icons/` 內的 158 張圖示為各上游套件的官方圖案，此處僅作**識別各套件之用途**（nominative use），未主張任何權利；如原作者要求移除，請聯絡維護者，我會配合移除。
+
+The **catalog text and data files** in this repository (`README*.md`, `KiCad_官方套件完整中文說明文件.md`, `data/packages.json`, `data/packages.csv`, `scripts/fetch_pcm.py`) are shared under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — free to quote, adapt and use commercially with attribution; full legal text in [`LICENSE.md`](LICENSE.md). **The listed KiCad packages themselves are not covered**: all rights remain with their original authors, so please follow each package's own license. The 158 images in `icons/` are the upstream packages' official artwork, used here solely to identify them (nominative use); they will be removed on request from the original authors.
+
 ## 快速導覽 / Quick Navigation
+
+- 📜 **[授權 / License（CC BY 4.0）](LICENSE.md)** — 目錄彙整資料採 CC BY 4.0；各套件與官方圖示權利仍屬原作者
 
 - 📕 **[KiCad 官方套件完整中文說明文件 (`KiCad_官方套件完整中文說明文件.md`)](KiCad_官方套件完整中文說明文件.md)** — **推薦閱讀！** 含 PCM 架構流程圖、`SWIG`/`IPC` 架構解析、12 大場景必裝推薦速查表（Top Picks）、全部 170 款套件圖示與深度中文解析
 - 📘 **[繁體中文分類目錄 (`README.zh-TW.md`)](README.zh-TW.md)** — 依 19 大細分領域整理全部 170 款套件（含圖示、版本、架構、授權與繁中說明）
